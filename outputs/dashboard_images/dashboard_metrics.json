@@ -1,0 +1,426 @@
+{
+  "total_income": 3059569.73,
+  "total_expenses": 2192752.25,
+  "total_savings": 339025.85,
+  "savings_rate": 0.11080834232204277,
+  "budget_variance": -12224.730000000047,
+  "top_category": "Housing",
+  "forecast_total": 382522.33,
+  "salary_plus_impact": 9092.869999999999,
+  "monthly": [
+    {
+      "month": "2023-01-01",
+      "label": "Jan 23",
+      "income": 79204.36,
+      "expenses": 54623.78,
+      "savings": 7870.3099999999995,
+      "surplus": 16710.270000000004
+    },
+    {
+      "month": "2023-02-01",
+      "label": "Feb 23",
+      "income": 82667.17,
+      "expenses": 59993.01,
+      "savings": 10398.849999999999,
+      "surplus": 12275.309999999998
+    },
+    {
+      "month": "2023-03-01",
+      "label": "Mar 23",
+      "income": 80850.81999999999,
+      "expenses": 57426.270000000004,
+      "savings": 8916.55,
+      "surplus": 14507.999999999989
+    },
+    {
+      "month": "2023-04-01",
+      "label": "Apr 23",
+      "income": 79119.06999999999,
+      "expenses": 55508.219999999994,
+      "savings": 9781.619999999999,
+      "surplus": 13829.23
+    },
+    {
+      "month": "2023-05-01",
+      "label": "May 23",
+      "income": 84438.35,
+      "expenses": 60206.68,
+      "savings": 9377.16,
+      "surplus": 14854.510000000006
+    },
+    {
+      "month": "2023-06-01",
+      "label": "Jun 23",
+      "income": 81254.81,
+      "expenses": 57414.46,
+      "savings": 10011.779999999999,
+      "surplus": 13828.57
+    },
+    {
+      "month": "2023-07-01",
+      "label": "Jul 23",
+      "income": 79705.03,
+      "expenses": 54743.81,
+      "savings": 8611.35,
+      "surplus": 16349.87
+    },
+    {
+      "month": "2023-08-01",
+      "label": "Aug 23",
+      "income": 85305.63,
+      "expenses": 59379.93,
+      "savings": 9682.560000000001,
+      "surplus": 16243.140000000003
+    },
+    {
+      "month": "2023-09-01",
+      "label": "Sep 23",
+      "income": 79645.41,
+      "expenses": 59593.71,
+      "savings": 9195.73,
+      "surplus": 10855.970000000005
+    },
+    {
+      "month": "2023-10-01",
+      "label": "Oct 23",
+      "income": 78538.48999999999,
+      "expenses": 63628.17,
+      "savings": 9337.619999999999,
+      "surplus": 5572.699999999993
+    },
+    {
+      "month": "2023-11-01",
+      "label": "Nov 23",
+      "income": 82794.46,
+      "expenses": 64312.19,
+      "savings": 8854.5,
+      "surplus": 9627.770000000004
+    },
+    {
+      "month": "2023-12-01",
+      "label": "Dec 23",
+      "income": 79817.45,
+      "expenses": 59913.049999999996,
+      "savings": 9000.55,
+      "surplus": 10903.850000000002
+    },
+    {
+      "month": "2024-01-01",
+      "label": "Jan 24",
+      "income": 80513.71,
+      "expenses": 56074.81,
+      "savings": 7893.389999999999,
+      "surplus": 16545.51000000001
+    },
+    {
+      "month": "2024-02-01",
+      "label": "Feb 24",
+      "income": 84343.33,
+      "expenses": 57709.14,
+      "savings": 10274.220000000001,
+      "surplus": 16359.970000000001
+    },
+    {
+      "month": "2024-03-01",
+      "label": "Mar 24",
+      "income": 79388.1,
+      "expenses": 56279.61,
+      "savings": 8723.91,
+      "surplus": 14384.580000000005
+    },
+    {
+      "month": "2024-04-01",
+      "label": "Apr 24",
+      "income": 84322.98,
+      "expenses": 59077.43,
+      "savings": 8867.44,
+      "surplus": 16378.109999999995
+    },
+    {
+      "month": "2024-05-01",
+      "label": "May 24",
+      "income": 88926.23,
+      "expenses": 60500.030000000006,
+      "savings": 10632.22,
+      "surplus": 17793.97999999999
+    },
+    {
+      "month": "2024-06-01",
+      "label": "Jun 24",
+      "income": 82435.06,
+      "expenses": 57864.310000000005,
+      "savings": 12179.34,
+      "surplus": 12391.409999999993
+    },
+    {
+      "month": "2024-07-01",
+      "label": "Jul 24",
+      "income": 84155.11,
+      "expenses": 62876.51,
+      "savings": 10164.529999999999,
+      "surplus": 11114.07
+    },
+    {
+      "month": "2024-08-01",
+      "label": "Aug 24",
+      "income": 88219.07,
+      "expenses": 54748.810000000005,
+      "savings": 10007.97,
+      "surplus": 23462.29
+    },
+    {
+      "month": "2024-09-01",
+      "label": "Sep 24",
+      "income": 82202.19,
+      "expenses": 60599.96,
+      "savings": 9302.880000000001,
+      "surplus": 12299.350000000002
+    },
+    {
+      "month": "2024-10-01",
+      "label": "Oct 24",
+      "income": 83214.01,
+      "expenses": 70948.64,
+      "savings": 8278.16,
+      "surplus": 3987.2099999999955
+    },
+    {
+      "month": "2024-11-01",
+      "label": "Nov 24",
+      "income": 88101.6,
+      "expenses": 65692.72,
+      "savings": 7140.14,
+      "surplus": 15268.740000000005
+    },
+    {
+      "month": "2024-12-01",
+      "label": "Dec 24",
+      "income": 83564.59,
+      "expenses": 67774.3,
+      "savings": 9175.5,
+      "surplus": 6614.789999999994
+    },
+    {
+      "month": "2025-01-01",
+      "label": "Jan 25",
+      "income": 83279.92,
+      "expenses": 55442.86,
+      "savings": 9139.349999999999,
+      "surplus": 18697.71
+    },
+    {
+      "month": "2025-02-01",
+      "label": "Feb 25",
+      "income": 88638.36,
+      "expenses": 64775.87,
+      "savings": 8134.96,
+      "surplus": 15727.529999999999
+    },
+    {
+      "month": "2025-03-01",
+      "label": "Mar 25",
+      "income": 85557.61,
+      "expenses": 64038.23,
+      "savings": 9565.630000000001,
+      "surplus": 11953.749999999996
+    },
+    {
+      "month": "2025-04-01",
+      "label": "Apr 25",
+      "income": 88775.49,
+      "expenses": 66405.11,
+      "savings": 8251.43,
+      "surplus": 14118.950000000004
+    },
+    {
+      "month": "2025-05-01",
+      "label": "May 25",
+      "income": 95720.53,
+      "expenses": 62387.04,
+      "savings": 9302.71,
+      "surplus": 24030.78
+    },
+    {
+      "month": "2025-06-01",
+      "label": "Jun 25",
+      "income": 89298.47,
+      "expenses": 61771.09,
+      "savings": 11382.0,
+      "surplus": 16145.380000000005
+    },
+    {
+      "month": "2025-07-01",
+      "label": "Jul 25",
+      "income": 89645.2,
+      "expenses": 57301.01,
+      "savings": 9781.25,
+      "surplus": 22562.939999999995
+    },
+    {
+      "month": "2025-08-01",
+      "label": "Aug 25",
+      "income": 94693.89000000001,
+      "expenses": 60584.05,
+      "savings": 10140.400000000001,
+      "surplus": 23969.44000000001
+    },
+    {
+      "month": "2025-09-01",
+      "label": "Sep 25",
+      "income": 89055.4,
+      "expenses": 53977.090000000004,
+      "savings": 9263.8,
+      "surplus": 25814.50999999999
+    },
+    {
+      "month": "2025-10-01",
+      "label": "Oct 25",
+      "income": 88706.18,
+      "expenses": 67084.21,
+      "savings": 9346.779999999999,
+      "surplus": 12275.189999999988
+    },
+    {
+      "month": "2025-11-01",
+      "label": "Nov 25",
+      "income": 95589.19,
+      "expenses": 72065.1,
+      "savings": 11821.509999999998,
+      "surplus": 11702.579999999998
+    },
+    {
+      "month": "2025-12-01",
+      "label": "Dec 25",
+      "income": 87882.46,
+      "expenses": 70031.04,
+      "savings": 9217.75,
+      "surplus": 8633.670000000013
+    }
+  ],
+  "category": [
+    {
+      "category": "Housing",
+      "need_want": "Need",
+      "amount": 680074.45,
+      "budget": 695137.48
+    },
+    {
+      "category": "Food",
+      "need_want": "Need",
+      "amount": 362134.46,
+      "budget": 368234.95
+    },
+    {
+      "category": "Investments",
+      "need_want": "Saving",
+      "amount": 339025.85,
+      "budget": 338175.0
+    },
+    {
+      "category": "Shopping",
+      "need_want": "Want",
+      "amount": 295874.12,
+      "budget": 282845.5
+    },
+    {
+      "category": "Travel",
+      "need_want": "Want",
+      "amount": 218073.51,
+      "budget": 204277.37
+    },
+    {
+      "category": "Transport",
+      "need_want": "Need",
+      "amount": 196968.96,
+      "budget": 195390.01
+    },
+    {
+      "category": "Education",
+      "need_want": "Need",
+      "amount": 158858.71,
+      "budget": 157814.98
+    },
+    {
+      "category": "Healthcare",
+      "need_want": "Need",
+      "amount": 140423.24,
+      "budget": 139332.97
+    },
+    {
+      "category": "Entertainment",
+      "need_want": "Want",
+      "amount": 140344.8,
+      "budget": 137494.26
+    }
+  ],
+  "forecast": [
+    {
+      "month": "2026-01-01",
+      "label": "Jan 2026",
+      "forecast": 59398.88,
+      "lower": 55542.49,
+      "upper": 63255.28
+    },
+    {
+      "month": "2026-02-01",
+      "label": "Feb 2026",
+      "forecast": 64947.99,
+      "lower": 61091.6,
+      "upper": 68804.39
+    },
+    {
+      "month": "2026-03-01",
+      "label": "Mar 2026",
+      "forecast": 63692.11,
+      "lower": 59835.71,
+      "upper": 67548.5
+    },
+    {
+      "month": "2026-04-01",
+      "label": "Apr 2026",
+      "forecast": 65430.23,
+      "lower": 61573.83,
+      "upper": 69286.62
+    },
+    {
+      "month": "2026-05-01",
+      "label": "May 2026",
+      "forecast": 65472.19,
+      "lower": 61615.79,
+      "upper": 69328.58
+    },
+    {
+      "month": "2026-06-01",
+      "label": "Jun 2026",
+      "forecast": 63580.93,
+      "lower": 59724.53,
+      "upper": 67437.33
+    }
+  ],
+  "scenario": [
+    {
+      "scenario": "Base Case",
+      "income": 90928.72,
+      "expenses": 63507.08,
+      "surplus": 17493.06
+    },
+    {
+      "scenario": "Salary +10%",
+      "income": 100021.59,
+      "expenses": 63507.08,
+      "surplus": 26585.93
+    },
+    {
+      "scenario": "Salary -10%",
+      "income": 81835.85,
+      "expenses": 63507.08,
+      "surplus": 8400.18
+    },
+    {
+      "scenario": "Expense Cut 8%",
+      "income": 90928.72,
+      "expenses": 58426.52,
+      "surplus": 22573.62
+    }
+  ]
+}

@@ -1,0 +1,1447 @@
+Transaction_ID,Date,Month,Type,Category,Sub_Category,Amount,Budget_Amount,Payment_Method,Account,Need_Want,Merchant,Notes
+TXN00001,2023-01-01,2023-01,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jan 2023
+TXN00003,2023-01-01,2023-01,Income,Interest,Savings Interest,1067.73,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jan 2023
+TXN00018,2023-01-02,2023-01,Expense,Healthcare,Insurance,918.54,720.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00020,2023-01-03,2023-01,Expense,Healthcare,Medicines,213.92,720.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00035,2023-01-03,2023-01,Expense,Shopping,Personal Care,307.88,1200.0,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN00002,2023-01-04,2023-01,Income,Freelance,Consulting,4636.63,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jan 2023
+TXN00027,2023-01-04,2023-01,Expense,Entertainment,Events,305.45,583.33,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN00005,2023-01-06,2023-01,Expense,Housing,Rent,15077.82,9250.0,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Rent
+TXN00024,2023-01-06,2023-01,Expense,Education,Courses,431.05,700.0,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00029,2023-01-06,2023-01,Expense,Entertainment,Events,779.04,583.33,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00034,2023-01-06,2023-01,Expense,Shopping,Electronics,1337.1,1200.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00011,2023-01-07,2023-01,Expense,Food,Groceries,687.05,1633.33,Debit Card,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00028,2023-01-07,2023-01,Expense,Entertainment,Streaming,1037.64,583.33,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN00013,2023-01-08,2023-01,Expense,Transport,Ride Share,1644.26,1300.0,UPI,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00041,2023-01-08,2023-01,Expense,Travel,Hotel,3208.56,1300.0,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Hotel
+TXN00043,2023-01-09,2023-01,Savings,Investments,Mutual Fund SIP,6477.95,4500.0,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00010,2023-01-10,2023-01,Expense,Food,Dining Out,308.15,1633.33,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN00021,2023-01-11,2023-01,Expense,Education,Courses,1463.91,700.0,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00026,2023-01-11,2023-01,Expense,Education,Books,120.0,700.0,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN00042,2023-01-12,2023-01,Expense,Travel,Tickets,542.72,1300.0,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00012,2023-01-13,2023-01,Expense,Transport,Fuel,642.57,1300.0,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN00019,2023-01-13,2023-01,Expense,Healthcare,Insurance,693.77,720.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00032,2023-01-13,2023-01,Expense,Entertainment,Movies,248.83,583.33,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00036,2023-01-13,2023-01,Expense,Shopping,Clothing,120.0,1200.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00008,2023-01-14,2023-01,Expense,Food,Snacks,2875.04,1633.33,Credit Card,Credit Card,Need,Big Bazaar,Food - Snacks
+TXN00015,2023-01-14,2023-01,Expense,Transport,Fuel,2562.65,1300.0,Debit Card,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00033,2023-01-14,2023-01,Expense,Shopping,Clothing,973.6,1200.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00004,2023-01-15,2023-01,Expense,Housing,Utilities,1060.23,9250.0,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN00017,2023-01-16,2023-01,Expense,Healthcare,Doctor Visit,557.36,720.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00016,2023-01-17,2023-01,Expense,Healthcare,Doctor Visit,1006.55,720.0,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00031,2023-01-17,2023-01,Expense,Entertainment,Streaming,683.23,583.33,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Streaming
+TXN00025,2023-01-18,2023-01,Expense,Education,Books,654.48,700.0,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00009,2023-01-20,2023-01,Expense,Food,Dining Out,407.92,1633.33,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN00022,2023-01-20,2023-01,Expense,Education,Courses,411.88,700.0,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN00039,2023-01-20,2023-01,Expense,Travel,Tickets,120.0,1300.0,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN00030,2023-01-21,2023-01,Expense,Entertainment,Streaming,305.84,583.33,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00006,2023-01-22,2023-01,Expense,Food,Groceries,4948.87,1633.33,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00040,2023-01-22,2023-01,Expense,Travel,Local Travel,1738.75,1300.0,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN00014,2023-01-23,2023-01,Expense,Transport,Ride Share,564.85,1300.0,UPI,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00037,2023-01-23,2023-01,Expense,Shopping,Personal Care,2869.49,1200.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00038,2023-01-24,2023-01,Expense,Shopping,Clothing,877.8,1200.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00007,2023-01-26,2023-01,Expense,Food,Groceries,863.99,1633.33,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN00023,2023-01-27,2023-01,Expense,Education,Books,1052.99,700.0,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00044,2023-01-27,2023-01,Savings,Investments,Fixed Deposit,1392.36,4500.0,UPI,UPI Wallet,Saving,Groww,Investments - Fixed Deposit
+TXN00045,2023-02-01,2023-02,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Feb 2023
+TXN00046,2023-02-01,2023-02,Income,Freelance,Consulting,8270.96,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Feb 2023
+TXN00047,2023-02-05,2023-02,Income,Interest,Savings Interest,896.21,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Feb 2023
+TXN00048,2023-02-05,2023-02,Expense,Housing,Utilities,7641.46,9273.12,UPI,UPI Wallet,Need,City Homes,Housing - Utilities
+TXN00053,2023-02-05,2023-02,Expense,Food,Dining Out,1430.8,1964.9,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00054,2023-02-05,2023-02,Expense,Food,Groceries,4642.49,1964.9,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00057,2023-02-05,2023-02,Expense,Transport,Fuel,2706.02,1737.67,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00084,2023-02-05,2023-02,Savings,Investments,Emergency Fund,5686.37,4511.25,UPI,UPI Wallet,Saving,Zerodha,Investments - Emergency Fund
+TXN00066,2023-02-07,2023-02,Expense,Education,Courses,1024.14,701.75,Credit Card,Credit Card,Need,Book Store,Education - Courses
+TXN00071,2023-02-08,2023-02,Expense,Entertainment,Movies,776.13,584.79,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00063,2023-02-09,2023-02,Expense,Education,Books,1016.11,701.75,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00083,2023-02-09,2023-02,Expense,Travel,Local Travel,877.48,1303.25,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN00069,2023-02-10,2023-02,Expense,Entertainment,Events,2019.25,584.79,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN00049,2023-02-11,2023-02,Expense,Housing,Maintenance,13414.05,9273.12,UPI,UPI Wallet,Need,City Homes,Housing - Maintenance
+TXN00079,2023-02-11,2023-02,Expense,Shopping,Electronics,1565.96,1203.0,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Electronics
+TXN00059,2023-02-13,2023-02,Expense,Healthcare,Insurance,705.28,902.25,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00072,2023-02-13,2023-02,Expense,Entertainment,Movies,174.92,584.79,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN00078,2023-02-13,2023-02,Expense,Shopping,Electronics,350.35,1203.0,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN00073,2023-02-16,2023-02,Expense,Entertainment,Streaming,150.21,584.79,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN00081,2023-02-16,2023-02,Expense,Travel,Local Travel,2343.67,1303.25,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00068,2023-02-17,2023-02,Expense,Entertainment,Events,455.06,584.79,Credit Card,Credit Card,Want,Netflix,Entertainment - Events
+TXN00074,2023-02-17,2023-02,Expense,Shopping,Clothing,1089.12,1203.0,Debit Card,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN00051,2023-02-18,2023-02,Expense,Food,Snacks,159.07,1964.9,Credit Card,Credit Card,Need,Big Bazaar,Food - Snacks
+TXN00058,2023-02-19,2023-02,Expense,Healthcare,Doctor Visit,914.56,902.25,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00077,2023-02-20,2023-02,Expense,Shopping,Personal Care,204.47,1203.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00075,2023-02-21,2023-02,Expense,Shopping,Personal Care,120.0,1203.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00085,2023-02-21,2023-02,Savings,Investments,Emergency Fund,4712.48,4511.25,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN00052,2023-02-22,2023-02,Expense,Food,Groceries,2084.73,1964.9,Debit Card,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00061,2023-02-23,2023-02,Expense,Healthcare,Doctor Visit,986.69,902.25,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00082,2023-02-23,2023-02,Expense,Travel,Hotel,1127.15,1303.25,Credit Card,Credit Card,Want,Airline,Travel - Hotel
+TXN00050,2023-02-24,2023-02,Expense,Food,Groceries,933.75,1964.9,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00056,2023-02-24,2023-02,Expense,Transport,Ride Share,2261.54,1737.67,Credit Card,Credit Card,Need,Metro Rail,Transport - Ride Share
+TXN00070,2023-02-24,2023-02,Expense,Entertainment,Events,293.92,584.79,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00055,2023-02-25,2023-02,Expense,Transport,Ride Share,247.34,1737.67,UPI,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00065,2023-02-25,2023-02,Expense,Education,Certifications,435.58,701.75,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN00067,2023-02-26,2023-02,Expense,Education,Certifications,1157.71,701.75,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN00080,2023-02-26,2023-02,Expense,Travel,Local Travel,1491.19,1303.25,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Local Travel
+TXN00060,2023-02-27,2023-02,Expense,Healthcare,Medicines,1084.22,902.25,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00062,2023-02-27,2023-02,Expense,Education,Courses,120.0,701.75,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00064,2023-02-28,2023-02,Expense,Education,Books,480.62,701.75,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00076,2023-02-28,2023-02,Expense,Shopping,Clothing,3507.97,1203.0,UPI,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN00087,2023-03-01,2023-03,Income,Freelance,Consulting,6575.17,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Mar 2023
+TXN00099,2023-03-02,2023-03,Expense,Transport,Metro,120.0,871.0,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00100,2023-03-02,2023-03,Expense,Healthcare,Medicines,272.2,723.6,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00086,2023-03-03,2023-03,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Mar 2023
+TXN00090,2023-03-03,2023-03,Expense,Housing,Utilities,12524.41,9296.25,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN00113,2023-03-03,2023-03,Expense,Entertainment,Events,315.59,586.25,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00103,2023-03-04,2023-03,Expense,Healthcare,Insurance,2530.5,723.6,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN00115,2023-03-04,2023-03,Expense,Entertainment,Movies,895.64,586.25,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00120,2023-03-04,2023-03,Expense,Shopping,Clothing,2703.51,1447.2,Credit Card,Credit Card,Want,Nykaa,Shopping - Clothing
+TXN00088,2023-03-05,2023-03,Income,Interest,Savings Interest,775.65,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Mar 2023
+TXN00093,2023-03-05,2023-03,Expense,Food,Groceries,300.12,3283.0,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00119,2023-03-05,2023-03,Expense,Shopping,Electronics,155.66,1447.2,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00097,2023-03-06,2023-03,Expense,Transport,Metro,1056.63,871.0,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN00117,2023-03-08,2023-03,Expense,Shopping,Personal Care,2137.64,1447.2,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00101,2023-03-09,2023-03,Expense,Healthcare,Insurance,259.63,723.6,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN00104,2023-03-09,2023-03,Expense,Healthcare,Medicines,120.0,723.6,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00108,2023-03-09,2023-03,Expense,Education,Books,1016.34,703.5,Credit Card,Credit Card,Need,Udemy,Education - Books
+TXN00095,2023-03-10,2023-03,Expense,Transport,Fuel,1438.17,871.0,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00102,2023-03-10,2023-03,Expense,Healthcare,Medicines,538.46,723.6,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00128,2023-03-10,2023-03,Savings,Investments,Mutual Fund SIP,6055.58,4522.5,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00126,2023-03-11,2023-03,Expense,Travel,Hotel,745.74,1045.2,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN00121,2023-03-12,2023-03,Expense,Shopping,Clothing,288.53,1447.2,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00116,2023-03-14,2023-03,Expense,Entertainment,Movies,1117.8,586.25,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN00118,2023-03-14,2023-03,Expense,Shopping,Electronics,1510.64,1447.2,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN00122,2023-03-14,2023-03,Expense,Travel,Tickets,1238.28,1045.2,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN00092,2023-03-15,2023-03,Expense,Food,Snacks,1272.44,3283.0,Credit Card,Credit Card,Need,Local Cafe,Food - Snacks
+TXN00127,2023-03-15,2023-03,Savings,Investments,Mutual Fund SIP,2860.97,4522.5,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00091,2023-03-16,2023-03,Expense,Food,Dining Out,8936.18,3283.0,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00096,2023-03-16,2023-03,Expense,Transport,Fuel,205.59,871.0,Credit Card,Credit Card,Need,Metro Rail,Transport - Fuel
+TXN00125,2023-03-16,2023-03,Expense,Travel,Tickets,1212.52,1045.2,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN00123,2023-03-17,2023-03,Expense,Travel,Tickets,1462.69,1045.2,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00098,2023-03-18,2023-03,Expense,Transport,Metro,1670.31,871.0,Credit Card,Credit Card,Need,HP Fuel,Transport - Metro
+TXN00094,2023-03-19,2023-03,Expense,Transport,Fuel,258.08,871.0,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN00124,2023-03-19,2023-03,Expense,Travel,Hotel,590.09,1045.2,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN00111,2023-03-21,2023-03,Expense,Entertainment,Movies,120.0,586.25,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00112,2023-03-21,2023-03,Expense,Entertainment,Streaming,400.94,586.25,Credit Card,Credit Card,Want,PVR,Entertainment - Streaming
+TXN00105,2023-03-23,2023-03,Expense,Education,Certifications,120.0,703.5,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00107,2023-03-24,2023-03,Expense,Education,Courses,120.0,703.5,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00110,2023-03-24,2023-03,Expense,Education,Certifications,442.17,703.5,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00114,2023-03-25,2023-03,Expense,Entertainment,Streaming,221.45,586.25,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00106,2023-03-26,2023-03,Expense,Education,Courses,2229.24,703.5,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00089,2023-03-27,2023-03,Expense,Housing,Utilities,6759.08,9296.25,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN00109,2023-03-28,2023-03,Expense,Education,Certifications,120.0,703.5,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00131,2023-04-01,2023-04,Income,Interest,Savings Interest,766.92,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Apr 2023
+TXN00149,2023-04-02,2023-04,Expense,Education,Certifications,1148.01,846.3,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN00162,2023-04-02,2023-04,Expense,Shopping,Personal Care,810.82,1209.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00163,2023-04-02,2023-04,Expense,Travel,Tickets,1057.87,873.17,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00129,2023-04-03,2023-04,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Apr 2023
+TXN00145,2023-04-03,2023-04,Expense,Healthcare,Insurance,1033.19,604.5,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN00160,2023-04-03,2023-04,Expense,Shopping,Personal Care,120.0,1209.0,Credit Card,Credit Card,Want,Amazon,Shopping - Personal Care
+TXN00130,2023-04-05,2023-04,Income,Freelance,Consulting,4852.15,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Apr 2023
+TXN00134,2023-04-05,2023-04,Expense,Food,Groceries,3585.22,3291.17,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00140,2023-04-06,2023-04,Expense,Healthcare,Insurance,379.59,604.5,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00141,2023-04-08,2023-04,Expense,Healthcare,Insurance,476.86,604.5,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00143,2023-04-08,2023-04,Expense,Healthcare,Medicines,153.14,604.5,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00156,2023-04-09,2023-04,Expense,Entertainment,Streaming,1803.59,587.71,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00159,2023-04-09,2023-04,Expense,Shopping,Clothing,521.65,1209.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00157,2023-04-10,2023-04,Expense,Shopping,Personal Care,1013.04,1209.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00165,2023-04-11,2023-04,Expense,Travel,Hotel,120.0,873.17,UPI,UPI Wallet,Want,Hotel Partner,Travel - Hotel
+TXN00168,2023-04-11,2023-04,Expense,Travel,Local Travel,120.0,873.17,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Local Travel
+TXN00147,2023-04-12,2023-04,Expense,Education,Certifications,445.62,846.3,Debit Card,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00146,2023-04-13,2023-04,Expense,Education,Books,759.32,846.3,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN00169,2023-04-13,2023-04,Savings,Investments,Emergency Fund,3480.97,4533.75,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN00137,2023-04-14,2023-04,Expense,Transport,Ride Share,2158.39,1746.33,Debit Card,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00132,2023-04-15,2023-04,Expense,Housing,Rent,16757.67,9319.38,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Rent
+TXN00142,2023-04-17,2023-04,Expense,Healthcare,Medicines,656.85,604.5,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Medicines
+TXN00166,2023-04-17,2023-04,Expense,Travel,Local Travel,599.92,873.17,Bank Transfer,Savings Account,Want,IRCTC,Travel - Local Travel
+TXN00150,2023-04-18,2023-04,Expense,Education,Books,1468.12,846.3,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00151,2023-04-18,2023-04,Expense,Entertainment,Events,697.6,587.71,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00144,2023-04-19,2023-04,Expense,Healthcare,Insurance,771.08,604.5,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00155,2023-04-19,2023-04,Expense,Entertainment,Movies,569.38,587.71,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN00158,2023-04-19,2023-04,Expense,Shopping,Personal Care,804.21,1209.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00136,2023-04-20,2023-04,Expense,Food,Dining Out,1040.63,3291.17,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00164,2023-04-20,2023-04,Expense,Travel,Local Travel,1557.53,873.17,UPI,UPI Wallet,Want,Hotel Partner,Travel - Local Travel
+TXN00154,2023-04-21,2023-04,Expense,Entertainment,Streaming,120.0,587.71,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN00139,2023-04-23,2023-04,Expense,Transport,Ride Share,120.0,1746.33,Credit Card,Credit Card,Need,Metro Rail,Transport - Ride Share
+TXN00153,2023-04-23,2023-04,Expense,Entertainment,Streaming,266.44,587.71,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00167,2023-04-25,2023-04,Expense,Travel,Tickets,1964.3,873.17,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN00133,2023-04-26,2023-04,Expense,Housing,Rent,1237.92,9319.38,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN00138,2023-04-26,2023-04,Expense,Transport,Fuel,2932.76,1746.33,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN00152,2023-04-26,2023-04,Expense,Entertainment,Events,305.34,587.71,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00161,2023-04-27,2023-04,Expense,Shopping,Electronics,4301.02,1209.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00135,2023-04-28,2023-04,Expense,Food,Dining Out,3030.27,3291.17,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00148,2023-04-28,2023-04,Expense,Education,Books,600.87,846.3,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00170,2023-04-28,2023-04,Savings,Investments,Mutual Fund SIP,6300.65,4533.75,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00194,2023-05-02,2023-05,Expense,Entertainment,Events,136.79,1178.33,UPI,UPI Wallet,Want,Netflix,Entertainment - Events
+TXN00201,2023-05-02,2023-05,Expense,Travel,Local Travel,2605.03,1750.67,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00205,2023-05-02,2023-05,Savings,Investments,Mutual Fund SIP,345.21,4545.0,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00173,2023-05-03,2023-05,Income,Interest,Savings Interest,878.91,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for May 2023
+TXN00172,2023-05-04,2023-05,Income,Freelance,Consulting,10059.44,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for May 2023
+TXN00171,2023-05-05,2023-05,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for May 2023
+TXN00185,2023-05-05,2023-05,Expense,Healthcare,Medicines,600.79,606.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00188,2023-05-05,2023-05,Expense,Healthcare,Medicines,120.0,606.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00182,2023-05-06,2023-05,Expense,Transport,Ride Share,2680.13,1750.67,UPI,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00199,2023-05-06,2023-05,Expense,Shopping,Personal Care,120.0,1818.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00204,2023-05-06,2023-05,Savings,Investments,Fixed Deposit,9031.95,4545.0,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Fixed Deposit
+TXN00193,2023-05-07,2023-05,Expense,Education,Courses,612.79,1060.5,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN00176,2023-05-08,2023-05,Expense,Food,Dining Out,873.47,1979.6,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN00195,2023-05-08,2023-05,Expense,Entertainment,Events,752.27,1178.33,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN00197,2023-05-08,2023-05,Expense,Shopping,Clothing,262.74,1818.0,Credit Card,Credit Card,Want,Myntra,Shopping - Clothing
+TXN00180,2023-05-09,2023-05,Expense,Food,Dining Out,3594.34,1979.6,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00179,2023-05-10,2023-05,Expense,Food,Snacks,1089.93,1979.6,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00183,2023-05-10,2023-05,Expense,Transport,Metro,1319.96,1750.67,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00200,2023-05-10,2023-05,Expense,Shopping,Clothing,6422.97,1818.0,UPI,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00174,2023-05-11,2023-05,Expense,Housing,Utilities,14893.72,9342.5,Bank Transfer,Savings Account,Need,City Homes,Housing - Utilities
+TXN00191,2023-05-11,2023-05,Expense,Education,Courses,730.06,1060.5,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN00187,2023-05-12,2023-05,Expense,Healthcare,Insurance,2037.05,606.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00184,2023-05-15,2023-05,Expense,Healthcare,Insurance,179.8,606.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00189,2023-05-15,2023-05,Expense,Healthcare,Medicines,407.17,606.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00192,2023-05-15,2023-05,Expense,Education,Courses,2278.01,1060.5,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN00177,2023-05-16,2023-05,Expense,Food,Snacks,476.11,1979.6,UPI,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00181,2023-05-17,2023-05,Expense,Transport,Metro,1437.13,1750.67,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN00190,2023-05-18,2023-05,Expense,Education,Books,350.62,1060.5,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00178,2023-05-19,2023-05,Expense,Food,Groceries,2180.07,1979.6,Credit Card,Credit Card,Need,Zomato,Food - Groceries
+TXN00186,2023-05-20,2023-05,Expense,Healthcare,Insurance,120.0,606.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00202,2023-05-21,2023-05,Expense,Travel,Hotel,1541.41,1750.67,Bank Transfer,Savings Account,Want,Airline,Travel - Hotel
+TXN00196,2023-05-24,2023-05,Expense,Entertainment,Streaming,2839.58,1178.33,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Streaming
+TXN00198,2023-05-26,2023-05,Expense,Shopping,Personal Care,870.91,1818.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00203,2023-05-26,2023-05,Expense,Travel,Local Travel,1391.13,1750.67,Credit Card,Credit Card,Want,IRCTC,Travel - Local Travel
+TXN00175,2023-05-28,2023-05,Expense,Housing,Rent,7282.7,9342.5,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN00207,2023-06-01,2023-06,Income,Freelance,Consulting,6798.03,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jun 2023
+TXN00208,2023-06-02,2023-06,Income,Interest,Savings Interest,956.78,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jun 2023
+TXN00229,2023-06-02,2023-06,Expense,Education,Books,3780.3,1417.5,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00228,2023-06-03,2023-06,Expense,Education,Courses,182.04,1417.5,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00232,2023-06-03,2023-06,Expense,Entertainment,Movies,146.44,885.94,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN00234,2023-06-04,2023-06,Expense,Shopping,Clothing,1454.68,1822.5,Credit Card,Credit Card,Want,Myntra,Shopping - Clothing
+TXN00236,2023-06-04,2023-06,Expense,Shopping,Clothing,1904.84,1822.5,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00206,2023-06-05,2023-06,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jun 2023
+TXN00210,2023-06-05,2023-06,Expense,Housing,Rent,6000.29,9365.62,UPI,UPI Wallet,Need,Electricity Board,Housing - Rent
+TXN00243,2023-06-05,2023-06,Expense,Travel,Hotel,120.3,877.5,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Hotel
+TXN00209,2023-06-06,2023-06,Expense,Housing,Rent,11530.65,9365.62,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN00211,2023-06-08,2023-06,Expense,Food,Snacks,1133.78,2480.62,Debit Card,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00239,2023-06-08,2023-06,Expense,Travel,Hotel,3716.34,877.5,Bank Transfer,Savings Account,Want,Airline,Travel - Hotel
+TXN00244,2023-06-08,2023-06,Savings,Investments,Fixed Deposit,9197.46,4556.25,Bank Transfer,Savings Account,Saving,Groww,Investments - Fixed Deposit
+TXN00222,2023-06-10,2023-06,Expense,Healthcare,Doctor Visit,1057.67,680.4,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00212,2023-06-12,2023-06,Expense,Food,Groceries,3149.95,2480.62,Credit Card,Credit Card,Need,Zomato,Food - Groceries
+TXN00225,2023-06-12,2023-06,Expense,Healthcare,Doctor Visit,601.1,680.4,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00214,2023-06-13,2023-06,Expense,Food,Snacks,5014.8,2480.62,UPI,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00218,2023-06-13,2023-06,Expense,Transport,Ride Share,1988.63,877.5,Debit Card,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00223,2023-06-13,2023-06,Expense,Healthcare,Doctor Visit,815.91,680.4,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00215,2023-06-14,2023-06,Expense,Transport,Metro,120.0,877.5,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN00224,2023-06-14,2023-06,Expense,Healthcare,Doctor Visit,1199.79,680.4,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00227,2023-06-14,2023-06,Expense,Education,Books,214.84,1417.5,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN00241,2023-06-15,2023-06,Expense,Travel,Tickets,216.61,877.5,Credit Card,Credit Card,Want,Hotel Partner,Travel - Tickets
+TXN00219,2023-06-16,2023-06,Expense,Transport,Metro,144.53,877.5,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00233,2023-06-16,2023-06,Expense,Entertainment,Events,276.41,885.94,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN00242,2023-06-16,2023-06,Expense,Travel,Hotel,1425.72,877.5,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN00213,2023-06-17,2023-06,Expense,Food,Dining Out,198.78,2480.62,Debit Card,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN00237,2023-06-18,2023-06,Expense,Shopping,Personal Care,713.25,1822.5,Credit Card,Credit Card,Want,Amazon,Shopping - Personal Care
+TXN00216,2023-06-20,2023-06,Expense,Transport,Fuel,923.07,877.5,UPI,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN00226,2023-06-20,2023-06,Expense,Healthcare,Medicines,120.0,680.4,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00221,2023-06-21,2023-06,Expense,Healthcare,Insurance,1068.98,680.4,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Insurance
+TXN00235,2023-06-21,2023-06,Expense,Shopping,Personal Care,2308.47,1822.5,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00230,2023-06-22,2023-06,Expense,Entertainment,Streaming,709.63,885.94,Credit Card,Credit Card,Want,PVR,Entertainment - Streaming
+TXN00220,2023-06-23,2023-06,Expense,Transport,Ride Share,1347.51,877.5,UPI,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00238,2023-06-24,2023-06,Expense,Travel,Local Travel,532.46,877.5,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN00217,2023-06-25,2023-06,Expense,Transport,Fuel,764.19,877.5,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN00245,2023-06-26,2023-06,Savings,Investments,Emergency Fund,814.32,4556.25,Bank Transfer,Savings Account,Saving,Groww,Investments - Emergency Fund
+TXN00240,2023-06-27,2023-06,Expense,Travel,Tickets,152.78,877.5,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Tickets
+TXN00231,2023-06-28,2023-06,Expense,Entertainment,Events,2379.72,885.94,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN00246,2023-07-01,2023-07,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jul 2023
+TXN00247,2023-07-02,2023-07,Income,Freelance,Consulting,5296.7,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jul 2023
+TXN00252,2023-07-02,2023-07,Expense,Food,Groceries,175.45,1657.83,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00280,2023-07-02,2023-07,Expense,Shopping,Personal Care,844.33,1827.0,Credit Card,Credit Card,Want,Nykaa,Shopping - Personal Care
+TXN00253,2023-07-03,2023-07,Expense,Food,Groceries,208.21,1657.83,Debit Card,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00268,2023-07-03,2023-07,Expense,Education,Books,819.73,710.5,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00248,2023-07-05,2023-07,Income,Interest,Savings Interest,908.33,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jul 2023
+TXN00262,2023-07-05,2023-07,Expense,Healthcare,Doctor Visit,888.8,818.5,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00254,2023-07-06,2023-07,Expense,Food,Snacks,6526.92,1657.83,Credit Card,Credit Card,Need,Big Bazaar,Food - Snacks
+TXN00259,2023-07-06,2023-07,Expense,Transport,Ride Share,632.32,1319.5,Debit Card,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00271,2023-07-06,2023-07,Expense,Education,Certifications,995.87,710.5,UPI,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00282,2023-07-06,2023-07,Expense,Travel,Local Travel,120.0,879.67,UPI,UPI Wallet,Want,Hotel Partner,Travel - Local Travel
+TXN00258,2023-07-09,2023-07,Expense,Transport,Metro,2030.22,1319.5,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00281,2023-07-09,2023-07,Expense,Shopping,Electronics,6665.41,1827.0,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00264,2023-07-10,2023-07,Expense,Healthcare,Medicines,1108.99,818.5,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00261,2023-07-11,2023-07,Expense,Healthcare,Medicines,601.84,818.5,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00269,2023-07-13,2023-07,Expense,Education,Courses,565.26,710.5,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00288,2023-07-13,2023-07,Savings,Investments,Fixed Deposit,3903.94,4567.5,UPI,UPI Wallet,Saving,Zerodha,Investments - Fixed Deposit
+TXN00256,2023-07-14,2023-07,Expense,Food,Dining Out,639.32,1657.83,Debit Card,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN00274,2023-07-14,2023-07,Expense,Entertainment,Streaming,536.65,592.08,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00279,2023-07-14,2023-07,Expense,Shopping,Personal Care,120.0,1827.0,UPI,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00286,2023-07-14,2023-07,Expense,Travel,Tickets,2685.71,879.67,Credit Card,Credit Card,Want,IRCTC,Travel - Tickets
+TXN00283,2023-07-15,2023-07,Expense,Travel,Hotel,500.85,879.67,Credit Card,Credit Card,Want,Airline,Travel - Hotel
+TXN00267,2023-07-17,2023-07,Expense,Education,Books,120.0,710.5,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00276,2023-07-17,2023-07,Expense,Entertainment,Streaming,627.58,592.08,Credit Card,Credit Card,Want,PVR,Entertainment - Streaming
+TXN00263,2023-07-19,2023-07,Expense,Healthcare,Medicines,120.0,818.5,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00275,2023-07-19,2023-07,Expense,Entertainment,Events,120.0,592.08,UPI,UPI Wallet,Want,Netflix,Entertainment - Events
+TXN00270,2023-07-20,2023-07,Expense,Education,Certifications,1342.21,710.5,UPI,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00278,2023-07-20,2023-07,Expense,Shopping,Personal Care,2078.01,1827.0,Credit Card,Credit Card,Want,Amazon,Shopping - Personal Care
+TXN00287,2023-07-20,2023-07,Expense,Travel,Tickets,467.91,879.67,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN00260,2023-07-21,2023-07,Expense,Transport,Fuel,802.49,1319.5,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00285,2023-07-21,2023-07,Expense,Travel,Tickets,762.68,879.67,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Tickets
+TXN00273,2023-07-22,2023-07,Expense,Entertainment,Events,526.77,592.08,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN00289,2023-07-23,2023-07,Savings,Investments,Mutual Fund SIP,4707.41,4567.5,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00249,2023-07-24,2023-07,Expense,Housing,Maintenance,9501.54,9388.75,UPI,UPI Wallet,Need,City Homes,Housing - Maintenance
+TXN00250,2023-07-24,2023-07,Expense,Housing,Utilities,642.66,9388.75,Bank Transfer,Savings Account,Need,Water Utility,Housing - Utilities
+TXN00277,2023-07-24,2023-07,Expense,Entertainment,Streaming,1036.25,592.08,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN00265,2023-07-25,2023-07,Expense,Healthcare,Medicines,1876.41,818.5,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00251,2023-07-26,2023-07,Expense,Food,Snacks,922.02,1657.83,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00255,2023-07-26,2023-07,Expense,Food,Dining Out,2122.44,1657.83,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00272,2023-07-26,2023-07,Expense,Entertainment,Movies,578.64,592.08,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN00266,2023-07-27,2023-07,Expense,Education,Courses,846.28,710.5,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00257,2023-07-28,2023-07,Expense,Transport,Metro,2158.49,1319.5,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00284,2023-07-28,2023-07,Expense,Travel,Local Travel,1425.55,879.67,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN00290,2023-08-01,2023-08,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Aug 2023
+TXN00291,2023-08-03,2023-08,Income,Freelance,Consulting,11027.35,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Aug 2023
+TXN00292,2023-08-03,2023-08,Income,Interest,Savings Interest,778.28,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Aug 2023
+TXN00304,2023-08-03,2023-08,Expense,Healthcare,Doctor Visit,482.96,820.51,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00309,2023-08-04,2023-08,Expense,Education,Certifications,121.24,854.7,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00316,2023-08-04,2023-08,Expense,Entertainment,Streaming,1486.47,1187.08,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00327,2023-08-04,2023-08,Savings,Investments,Mutual Fund SIP,6884.22,4578.75,UPI,UPI Wallet,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00300,2023-08-06,2023-08,Expense,Food,Snacks,6678.32,1661.92,Credit Card,Credit Card,Need,Big Bazaar,Food - Snacks
+TXN00315,2023-08-07,2023-08,Expense,Entertainment,Events,1421.74,1187.08,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN00305,2023-08-09,2023-08,Expense,Healthcare,Doctor Visit,506.13,820.51,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00307,2023-08-09,2023-08,Expense,Healthcare,Medicines,266.12,820.51,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Medicines
+TXN00298,2023-08-11,2023-08,Expense,Food,Snacks,258.69,1661.92,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN00314,2023-08-11,2023-08,Expense,Entertainment,Streaming,595.46,1187.08,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN00328,2023-08-12,2023-08,Savings,Investments,Emergency Fund,2798.34,4578.75,UPI,UPI Wallet,Saving,Zerodha,Investments - Emergency Fund
+TXN00317,2023-08-13,2023-08,Expense,Shopping,Clothing,702.69,1221.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00323,2023-08-13,2023-08,Expense,Travel,Local Travel,1041.61,1322.75,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00303,2023-08-14,2023-08,Expense,Transport,Ride Share,1657.29,1763.67,UPI,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00310,2023-08-14,2023-08,Expense,Education,Books,120.0,854.7,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00311,2023-08-14,2023-08,Expense,Education,Courses,1112.59,854.7,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00318,2023-08-14,2023-08,Expense,Shopping,Clothing,1915.1,1221.0,Credit Card,Credit Card,Want,Amazon,Shopping - Clothing
+TXN00325,2023-08-14,2023-08,Expense,Travel,Local Travel,687.61,1322.75,Credit Card,Credit Card,Want,IRCTC,Travel - Local Travel
+TXN00293,2023-08-15,2023-08,Expense,Housing,Utilities,9338.96,9411.88,Bank Transfer,Savings Account,Need,City Homes,Housing - Utilities
+TXN00297,2023-08-15,2023-08,Expense,Food,Groceries,2069.99,1661.92,UPI,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00313,2023-08-16,2023-08,Expense,Education,Courses,1633.4,854.7,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00320,2023-08-16,2023-08,Expense,Shopping,Clothing,1460.87,1221.0,UPI,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN00308,2023-08-17,2023-08,Expense,Healthcare,Medicines,2669.44,820.51,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00322,2023-08-19,2023-08,Expense,Shopping,Electronics,1608.4,1221.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00326,2023-08-19,2023-08,Expense,Travel,Hotel,4077.28,1322.75,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN00296,2023-08-21,2023-08,Expense,Food,Dining Out,1332.03,1661.92,Credit Card,Credit Card,Need,FreshMart,Food - Dining Out
+TXN00299,2023-08-22,2023-08,Expense,Food,Dining Out,275.54,1661.92,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN00321,2023-08-23,2023-08,Expense,Shopping,Electronics,749.47,1221.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00294,2023-08-24,2023-08,Expense,Housing,Rent,9987.72,9411.88,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN00295,2023-08-24,2023-08,Expense,Food,Dining Out,130.89,1661.92,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00306,2023-08-24,2023-08,Expense,Healthcare,Medicines,253.91,820.51,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00301,2023-08-26,2023-08,Expense,Transport,Fuel,701.5,1763.67,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00312,2023-08-26,2023-08,Expense,Education,Courses,1051.6,854.7,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00319,2023-08-26,2023-08,Expense,Shopping,Personal Care,120.0,1221.0,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00302,2023-08-27,2023-08,Expense,Transport,Metro,2377.27,1763.67,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN00324,2023-08-27,2023-08,Expense,Travel,Hotel,487.64,1322.75,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Hotel
+TXN00330,2023-09-02,2023-09,Income,Freelance,Consulting,5119.42,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Sep 2023
+TXN00331,2023-09-03,2023-09,Income,Interest,Savings Interest,1025.99,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Sep 2023
+TXN00364,2023-09-03,2023-09,Expense,Travel,Tickets,211.46,1768.0,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN00333,2023-09-04,2023-09,Expense,Housing,Rent,17249.88,9435.0,Bank Transfer,Savings Account,Need,Water Utility,Housing - Rent
+TXN00362,2023-09-04,2023-09,Expense,Shopping,Electronics,589.79,1836.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00329,2023-09-05,2023-09,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Sep 2023
+TXN00341,2023-09-05,2023-09,Expense,Transport,Metro,438.83,884.0,Debit Card,UPI Wallet,Need,Ola,Transport - Metro
+TXN00360,2023-09-05,2023-09,Expense,Shopping,Electronics,2406.85,1836.0,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN00337,2023-09-06,2023-09,Expense,Food,Groceries,1608.12,1666.0,Debit Card,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00342,2023-09-07,2023-09,Expense,Transport,Metro,391.44,884.0,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN00346,2023-09-07,2023-09,Expense,Healthcare,Doctor Visit,807.34,734.4,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00365,2023-09-07,2023-09,Expense,Travel,Local Travel,4613.2,1768.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00366,2023-09-07,2023-09,Savings,Investments,Emergency Fund,4067.38,4590.0,UPI,UPI Wallet,Saving,Bank RD,Investments - Emergency Fund
+TXN00352,2023-09-09,2023-09,Expense,Education,Certifications,120.0,1071.0,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN00351,2023-09-10,2023-09,Expense,Education,Courses,2730.8,1071.0,Credit Card,Credit Card,Need,Book Store,Education - Courses
+TXN00336,2023-09-12,2023-09,Expense,Food,Snacks,120.0,1666.0,Debit Card,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00350,2023-09-13,2023-09,Expense,Healthcare,Doctor Visit,404.47,734.4,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00334,2023-09-15,2023-09,Expense,Food,Groceries,3363.39,1666.0,UPI,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00344,2023-09-15,2023-09,Expense,Transport,Ride Share,679.65,884.0,Debit Card,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00338,2023-09-16,2023-09,Expense,Food,Groceries,5156.33,1666.0,UPI,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00345,2023-09-18,2023-09,Expense,Transport,Metro,1305.71,884.0,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00340,2023-09-21,2023-09,Expense,Transport,Fuel,1936.71,884.0,Credit Card,Credit Card,Need,Uber,Transport - Fuel
+TXN00343,2023-09-21,2023-09,Expense,Transport,Ride Share,679.12,884.0,UPI,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00353,2023-09-21,2023-09,Expense,Education,Courses,1313.5,1071.0,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00354,2023-09-21,2023-09,Expense,Education,Books,350.67,1071.0,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00356,2023-09-21,2023-09,Expense,Entertainment,Events,120.0,892.5,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN00361,2023-09-21,2023-09,Expense,Shopping,Clothing,1898.35,1836.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00335,2023-09-23,2023-09,Expense,Food,Dining Out,120.0,1666.0,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN00358,2023-09-23,2023-09,Expense,Entertainment,Movies,120.0,892.5,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00357,2023-09-24,2023-09,Expense,Entertainment,Streaming,1536.98,892.5,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00339,2023-09-25,2023-09,Expense,Food,Groceries,146.92,1666.0,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00349,2023-09-25,2023-09,Expense,Healthcare,Doctor Visit,326.35,734.4,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00359,2023-09-25,2023-09,Expense,Shopping,Electronics,563.43,1836.0,UPI,UPI Wallet,Want,Myntra,Shopping - Electronics
+TXN00367,2023-09-25,2023-09,Savings,Investments,Fixed Deposit,5128.35,4590.0,UPI,UPI Wallet,Saving,Bank RD,Investments - Fixed Deposit
+TXN00347,2023-09-27,2023-09,Expense,Healthcare,Medicines,1253.48,734.4,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00363,2023-09-27,2023-09,Expense,Travel,Hotel,287.3,1768.0,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN00332,2023-09-28,2023-09,Expense,Housing,Rent,5373.67,9435.0,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN00348,2023-09-28,2023-09,Expense,Healthcare,Medicines,120.0,734.4,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00355,2023-09-28,2023-09,Expense,Entertainment,Movies,1249.97,892.5,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN00370,2023-10-03,2023-10,Income,Interest,Savings Interest,756.68,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Oct 2023
+TXN00376,2023-10-03,2023-10,Expense,Food,Snacks,1497.86,2004.1,Debit Card,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN00398,2023-10-03,2023-10,Expense,Shopping,Personal Care,1056.1,1447.86,Debit Card,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00368,2023-10-04,2023-10,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Oct 2023
+TXN00373,2023-10-04,2023-10,Expense,Food,Snacks,6710.69,2004.1,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00384,2023-10-04,2023-10,Expense,Healthcare,Insurance,1371.53,736.2,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00389,2023-10-04,2023-10,Expense,Education,Books,419.33,715.75,Debit Card,UPI Wallet,Need,Book Store,Education - Books
+TXN00369,2023-10-05,2023-10,Income,Freelance,Consulting,4281.81,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Oct 2023
+TXN00371,2023-10-05,2023-10,Expense,Housing,Rent,12934.24,9458.12,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN00403,2023-10-05,2023-10,Expense,Travel,Local Travel,2635.52,1568.51,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Local Travel
+TXN00387,2023-10-06,2023-10,Expense,Healthcare,Medicines,120.0,736.2,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00399,2023-10-06,2023-10,Expense,Shopping,Personal Care,244.47,1447.86,Debit Card,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00372,2023-10-07,2023-10,Expense,Housing,Maintenance,6417.14,9458.12,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Maintenance
+TXN00379,2023-10-07,2023-10,Expense,Transport,Ride Share,416.71,1063.4,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00385,2023-10-07,2023-10,Expense,Healthcare,Insurance,120.0,736.2,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00401,2023-10-07,2023-10,Expense,Shopping,Personal Care,3723.64,1447.86,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Personal Care
+TXN00391,2023-10-08,2023-10,Expense,Education,Courses,741.93,715.75,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00390,2023-10-09,2023-10,Expense,Education,Certifications,120.0,715.75,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00404,2023-10-09,2023-10,Expense,Travel,Hotel,3169.94,1568.51,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Hotel
+TXN00382,2023-10-11,2023-10,Expense,Transport,Metro,120.0,1063.4,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00393,2023-10-11,2023-10,Expense,Education,Certifications,2393.97,715.75,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00406,2023-10-12,2023-10,Expense,Travel,Hotel,1271.96,1568.51,UPI,UPI Wallet,Want,Hotel Partner,Travel - Hotel
+TXN00380,2023-10-13,2023-10,Expense,Transport,Ride Share,2643.68,1063.4,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00388,2023-10-13,2023-10,Expense,Education,Books,825.29,715.75,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00405,2023-10-13,2023-10,Expense,Travel,Tickets,370.62,1568.51,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN00374,2023-10-15,2023-10,Expense,Food,Dining Out,1093.04,2004.1,UPI,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN00375,2023-10-15,2023-10,Expense,Food,Groceries,120.0,2004.1,UPI,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00408,2023-10-16,2023-10,Savings,Investments,Mutual Fund SIP,1914.21,4601.25,UPI,UPI Wallet,Saving,Groww,Investments - Mutual Fund SIP
+TXN00400,2023-10-18,2023-10,Expense,Shopping,Clothing,120.0,1447.86,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00377,2023-10-19,2023-10,Expense,Food,Groceries,120.0,2004.1,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00397,2023-10-19,2023-10,Expense,Shopping,Personal Care,2066.13,1447.86,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00381,2023-10-21,2023-10,Expense,Transport,Metro,1232.36,1063.4,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN00378,2023-10-22,2023-10,Expense,Transport,Fuel,1328.29,1063.4,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00383,2023-10-22,2023-10,Expense,Healthcare,Doctor Visit,1208.5,736.2,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00402,2023-10-22,2023-10,Expense,Shopping,Clothing,1495.06,1447.86,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00386,2023-10-25,2023-10,Expense,Healthcare,Medicines,1170.92,736.2,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00395,2023-10-25,2023-10,Expense,Entertainment,Movies,2008.02,1407.64,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Movies
+TXN00392,2023-10-26,2023-10,Expense,Education,Books,433.33,715.75,Credit Card,Credit Card,Need,Udemy,Education - Books
+TXN00396,2023-10-26,2023-10,Expense,Entertainment,Movies,415.65,1407.64,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Movies
+TXN00394,2023-10-27,2023-10,Expense,Entertainment,Movies,1492.25,1407.64,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN00407,2023-10-28,2023-10,Savings,Investments,Emergency Fund,7423.41,4601.25,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Emergency Fund
+TXN00411,2023-11-02,2023-11,Income,Interest,Savings Interest,880.07,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Nov 2023
+TXN00435,2023-11-02,2023-11,Expense,Entertainment,Events,317.49,705.54,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00434,2023-11-03,2023-11,Expense,Entertainment,Movies,1596.53,705.54,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN00436,2023-11-03,2023-11,Expense,Entertainment,Movies,120.0,705.54,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN00409,2023-11-04,2023-11,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Nov 2023
+TXN00421,2023-11-04,2023-11,Expense,Transport,Fuel,120.0,888.33,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00448,2023-11-04,2023-11,Expense,Travel,Hotel,173.78,1048.23,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Hotel
+TXN00410,2023-11-05,2023-11,Income,Freelance,Consulting,8414.39,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Nov 2023
+TXN00422,2023-11-05,2023-11,Expense,Transport,Metro,120.0,888.33,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00414,2023-11-07,2023-11,Expense,Food,Dining Out,3441.43,2009.0,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00417,2023-11-08,2023-11,Expense,Food,Dining Out,1922.94,2009.0,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00415,2023-11-09,2023-11,Expense,Food,Dining Out,778.33,2009.0,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00450,2023-11-09,2023-11,Savings,Investments,Fixed Deposit,6095.95,4612.5,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Fixed Deposit
+TXN00440,2023-11-10,2023-11,Expense,Shopping,Electronics,952.3,2177.1,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN00418,2023-11-12,2023-11,Expense,Food,Groceries,3197.7,2009.0,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN00412,2023-11-13,2023-11,Expense,Housing,Utilities,11572.62,9481.25,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Utilities
+TXN00432,2023-11-14,2023-11,Expense,Education,Certifications,1420.33,1435.0,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00445,2023-11-14,2023-11,Expense,Travel,Local Travel,2220.78,1048.23,UPI,UPI Wallet,Want,Airline,Travel - Local Travel
+TXN00431,2023-11-15,2023-11,Expense,Education,Books,638.78,1435.0,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00420,2023-11-16,2023-11,Expense,Transport,Ride Share,120.0,888.33,UPI,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00438,2023-11-16,2023-11,Expense,Entertainment,Streaming,628.24,705.54,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN00425,2023-11-17,2023-11,Expense,Healthcare,Insurance,155.69,738.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00419,2023-11-18,2023-11,Expense,Transport,Fuel,4615.87,888.33,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN00430,2023-11-18,2023-11,Expense,Education,Certifications,2649.73,1435.0,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00427,2023-11-20,2023-11,Expense,Healthcare,Insurance,931.1,738.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN00442,2023-11-20,2023-11,Expense,Shopping,Electronics,9961.28,2177.1,Debit Card,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN00413,2023-11-21,2023-11,Expense,Housing,Maintenance,4046.14,9481.25,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN00433,2023-11-21,2023-11,Expense,Entertainment,Movies,439.21,705.54,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00437,2023-11-22,2023-11,Expense,Entertainment,Movies,778.27,705.54,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN00416,2023-11-23,2023-11,Expense,Food,Groceries,1357.26,2009.0,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN00428,2023-11-23,2023-11,Expense,Healthcare,Insurance,125.48,738.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00446,2023-11-23,2023-11,Expense,Travel,Tickets,798.96,1048.23,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN00443,2023-11-24,2023-11,Expense,Travel,Tickets,2173.73,1048.23,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN00447,2023-11-24,2023-11,Expense,Travel,Local Travel,1101.7,1048.23,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Local Travel
+TXN00444,2023-11-25,2023-11,Expense,Travel,Tickets,1339.52,1048.23,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00426,2023-11-26,2023-11,Expense,Healthcare,Insurance,2160.57,738.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Insurance
+TXN00429,2023-11-26,2023-11,Expense,Healthcare,Medicines,292.77,738.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00449,2023-11-26,2023-11,Savings,Investments,Emergency Fund,2758.55,4612.5,UPI,UPI Wallet,Saving,Zerodha,Investments - Emergency Fund
+TXN00439,2023-11-27,2023-11,Expense,Shopping,Personal Care,596.77,2177.1,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN00423,2023-11-28,2023-11,Expense,Transport,Ride Share,977.52,888.33,Credit Card,Credit Card,Need,Metro Rail,Transport - Ride Share
+TXN00424,2023-11-28,2023-11,Expense,Transport,Metro,349.37,888.33,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Metro
+TXN00441,2023-11-28,2023-11,Expense,Shopping,Clothing,120.0,2177.1,UPI,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00453,2023-12-01,2023-12,Income,Interest,Savings Interest,967.19,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Dec 2023
+TXN00451,2023-12-02,2023-12,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Dec 2023
+TXN00477,2023-12-02,2023-12,Expense,Entertainment,Events,624.5,1060.89,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00452,2023-12-03,2023-12,Income,Freelance,Consulting,5350.26,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Dec 2023
+TXN00476,2023-12-03,2023-12,Expense,Entertainment,Events,3157.95,1060.89,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN00471,2023-12-04,2023-12,Expense,Education,Courses,732.74,863.1,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00480,2023-12-05,2023-12,Expense,Shopping,Electronics,4443.86,2909.88,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00475,2023-12-06,2023-12,Expense,Entertainment,Events,120.0,1060.89,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN00466,2023-12-08,2023-12,Expense,Healthcare,Insurance,255.89,924.75,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00484,2023-12-08,2023-12,Expense,Travel,Hotel,1087.66,1260.95,Bank Transfer,Savings Account,Want,Airline,Travel - Hotel
+TXN00464,2023-12-10,2023-12,Expense,Transport,Metro,584.98,890.5,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00479,2023-12-11,2023-12,Expense,Shopping,Personal Care,4918.98,2909.88,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00481,2023-12-11,2023-12,Expense,Travel,Local Travel,849.78,1260.95,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00463,2023-12-12,2023-12,Expense,Transport,Fuel,469.03,890.5,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00455,2023-12-13,2023-12,Expense,Housing,Rent,9768.98,9504.38,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN00472,2023-12-13,2023-12,Expense,Education,Books,1580.01,863.1,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN00473,2023-12-13,2023-12,Expense,Education,Books,571.61,863.1,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00485,2023-12-13,2023-12,Expense,Travel,Hotel,1391.35,1260.95,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN00456,2023-12-14,2023-12,Expense,Food,Groceries,888.44,3356.5,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00469,2023-12-14,2023-12,Expense,Education,Certifications,983.71,863.1,Debit Card,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00461,2023-12-16,2023-12,Expense,Transport,Fuel,287.56,890.5,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN00474,2023-12-16,2023-12,Expense,Entertainment,Streaming,337.21,1060.89,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00459,2023-12-17,2023-12,Expense,Transport,Ride Share,120.0,890.5,Debit Card,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00460,2023-12-17,2023-12,Expense,Transport,Fuel,362.67,890.5,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00454,2023-12-18,2023-12,Expense,Housing,Maintenance,6359.29,9504.38,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN00458,2023-12-18,2023-12,Expense,Food,Snacks,5090.46,3356.5,Credit Card,Credit Card,Need,Zomato,Food - Snacks
+TXN00478,2023-12-18,2023-12,Expense,Shopping,Personal Care,466.33,2909.88,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN00468,2023-12-19,2023-12,Expense,Healthcare,Medicines,756.42,924.75,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00482,2023-12-19,2023-12,Expense,Travel,Tickets,1901.98,1260.95,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN00483,2023-12-21,2023-12,Expense,Travel,Hotel,1763.96,1260.95,Credit Card,Credit Card,Want,Hotel Partner,Travel - Hotel
+TXN00457,2023-12-27,2023-12,Expense,Food,Groceries,3339.27,3356.5,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00470,2023-12-27,2023-12,Expense,Education,Certifications,518.73,863.1,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00486,2023-12-27,2023-12,Savings,Investments,Emergency Fund,732.05,4623.75,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN00487,2023-12-27,2023-12,Savings,Investments,Mutual Fund SIP,8268.5,4623.75,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00462,2023-12-28,2023-12,Expense,Transport,Ride Share,3486.94,890.5,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00465,2023-12-28,2023-12,Expense,Healthcare,Doctor Visit,2248.37,924.75,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00467,2023-12-28,2023-12,Expense,Healthcare,Doctor Visit,444.39,924.75,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00489,2024-01-01,2024-01,Income,Freelance,Consulting,5900.78,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jan 2024
+TXN00490,2024-01-01,2024-01,Income,Interest,Savings Interest,1112.93,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jan 2024
+TXN00500,2024-01-02,2024-01,Expense,Transport,Ride Share,120.0,892.67,Debit Card,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00501,2024-01-02,2024-01,Expense,Transport,Ride Share,912.57,892.67,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN00507,2024-01-02,2024-01,Expense,Education,Books,526.82,1081.5,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00513,2024-01-02,2024-01,Expense,Entertainment,Streaming,753.85,600.83,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00488,2024-01-03,2024-01,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jan 2024
+TXN00491,2024-01-03,2024-01,Expense,Housing,Utilities,14490.14,9527.5,UPI,UPI Wallet,Need,City Homes,Housing - Utilities
+TXN00511,2024-01-03,2024-01,Expense,Entertainment,Events,120.0,600.83,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00524,2024-01-03,2024-01,Expense,Travel,Hotel,940.74,1339.0,Bank Transfer,Savings Account,Want,IRCTC,Travel - Hotel
+TXN00508,2024-01-05,2024-01,Expense,Education,Books,120.0,1081.5,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00512,2024-01-05,2024-01,Expense,Entertainment,Events,1159.55,600.83,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00517,2024-01-06,2024-01,Expense,Shopping,Electronics,404.39,1236.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00496,2024-01-07,2024-01,Expense,Food,Dining Out,1549.77,2018.8,UPI,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN00502,2024-01-07,2024-01,Expense,Transport,Metro,576.81,892.67,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00523,2024-01-07,2024-01,Expense,Travel,Tickets,1166.08,1339.0,Credit Card,Credit Card,Want,Airline,Travel - Tickets
+TXN00519,2024-01-08,2024-01,Expense,Shopping,Electronics,1781.38,1236.0,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00525,2024-01-08,2024-01,Expense,Travel,Hotel,1925.82,1339.0,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Hotel
+TXN00503,2024-01-09,2024-01,Expense,Transport,Fuel,608.78,892.67,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00505,2024-01-09,2024-01,Expense,Healthcare,Doctor Visit,3406.86,1236.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00516,2024-01-09,2024-01,Expense,Entertainment,Events,1118.09,600.83,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00493,2024-01-10,2024-01,Expense,Food,Snacks,577.09,2018.8,Credit Card,Credit Card,Need,Zomato,Food - Snacks
+TXN00514,2024-01-10,2024-01,Expense,Entertainment,Streaming,120.0,600.83,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00494,2024-01-11,2024-01,Expense,Food,Groceries,4189.02,2018.8,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00527,2024-01-11,2024-01,Savings,Investments,Fixed Deposit,6726.24,4635.0,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Fixed Deposit
+TXN00506,2024-01-12,2024-01,Expense,Healthcare,Insurance,120.0,1236.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00520,2024-01-12,2024-01,Expense,Shopping,Clothing,1118.24,1236.0,Credit Card,Credit Card,Want,Amazon,Shopping - Clothing
+TXN00504,2024-01-13,2024-01,Expense,Healthcare,Doctor Visit,624.31,1236.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00495,2024-01-14,2024-01,Expense,Food,Dining Out,176.34,2018.8,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN00515,2024-01-14,2024-01,Expense,Entertainment,Streaming,120.0,600.83,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00521,2024-01-14,2024-01,Expense,Shopping,Electronics,1743.54,1236.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00522,2024-01-15,2024-01,Expense,Shopping,Clothing,827.18,1236.0,Credit Card,Credit Card,Want,Myntra,Shopping - Clothing
+TXN00528,2024-01-16,2024-01,Savings,Investments,Mutual Fund SIP,1167.15,4635.0,UPI,UPI Wallet,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00492,2024-01-19,2024-01,Expense,Housing,Maintenance,2941.31,9527.5,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Maintenance
+TXN00499,2024-01-22,2024-01,Expense,Transport,Metro,1054.45,892.67,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00497,2024-01-24,2024-01,Expense,Food,Dining Out,3806.72,2018.8,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00510,2024-01-24,2024-01,Expense,Education,Books,1824.74,1081.5,Debit Card,UPI Wallet,Need,Coursera,Education - Books
+TXN00498,2024-01-25,2024-01,Expense,Transport,Fuel,1326.81,892.67,Credit Card,Credit Card,Need,Uber,Transport - Fuel
+TXN00509,2024-01-25,2024-01,Expense,Education,Courses,1475.69,1081.5,UPI,UPI Wallet,Need,Udemy,Education - Courses
+TXN00518,2024-01-25,2024-01,Expense,Shopping,Electronics,1661.14,1236.0,Debit Card,UPI Wallet,Want,Myntra,Shopping - Electronics
+TXN00526,2024-01-27,2024-01,Expense,Travel,Tickets,686.58,1339.0,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Tickets
+TXN00530,2024-02-01,2024-02,Income,Freelance,Consulting,10117.61,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Feb 2024
+TXN00531,2024-02-01,2024-02,Income,Interest,Savings Interest,725.72,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Feb 2024
+TXN00529,2024-02-04,2024-02,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Feb 2024
+TXN00553,2024-02-04,2024-02,Expense,Entertainment,Movies,1193.06,1204.58,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00557,2024-02-05,2024-02,Expense,Shopping,Personal Care,1003.52,1486.8,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Personal Care
+TXN00561,2024-02-07,2024-02,Expense,Travel,Hotel,957.4,1342.25,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN00544,2024-02-08,2024-02,Expense,Healthcare,Medicines,267.23,619.5,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00552,2024-02-08,2024-02,Expense,Education,Courses,120.0,722.75,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN00539,2024-02-09,2024-02,Expense,Transport,Ride Share,2633.22,1789.67,UPI,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00542,2024-02-09,2024-02,Expense,Healthcare,Medicines,1846.85,619.5,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00543,2024-02-10,2024-02,Expense,Healthcare,Insurance,215.94,619.5,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Insurance
+TXN00547,2024-02-10,2024-02,Expense,Education,Courses,218.25,722.75,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00532,2024-02-11,2024-02,Expense,Housing,Utilities,10453.35,9550.62,Bank Transfer,Savings Account,Need,Water Utility,Housing - Utilities
+TXN00545,2024-02-11,2024-02,Expense,Healthcare,Medicines,239.9,619.5,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00548,2024-02-11,2024-02,Expense,Education,Courses,390.26,722.75,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00549,2024-02-11,2024-02,Expense,Education,Books,3091.54,722.75,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00541,2024-02-12,2024-02,Expense,Healthcare,Doctor Visit,1202.46,619.5,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00551,2024-02-12,2024-02,Expense,Education,Books,120.0,722.75,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00559,2024-02-12,2024-02,Expense,Shopping,Clothing,1583.05,1486.8,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00562,2024-02-12,2024-02,Expense,Travel,Tickets,2195.5,1342.25,Credit Card,Credit Card,Want,Airline,Travel - Tickets
+TXN00565,2024-02-13,2024-02,Savings,Investments,Emergency Fund,3667.5,4646.25,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN00556,2024-02-14,2024-02,Expense,Shopping,Personal Care,1581.87,1486.8,Credit Card,Credit Card,Want,Nykaa,Shopping - Personal Care
+TXN00558,2024-02-14,2024-02,Expense,Shopping,Electronics,3398.42,1486.8,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00566,2024-02-14,2024-02,Savings,Investments,Emergency Fund,6606.72,4646.25,UPI,UPI Wallet,Saving,Zerodha,Investments - Emergency Fund
+TXN00535,2024-02-15,2024-02,Expense,Food,Dining Out,5021.4,2529.62,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00550,2024-02-15,2024-02,Expense,Education,Books,157.48,722.75,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00540,2024-02-21,2024-02,Expense,Transport,Metro,1824.12,1789.67,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00534,2024-02-22,2024-02,Expense,Food,Groceries,3309.39,2529.62,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00536,2024-02-22,2024-02,Expense,Food,Snacks,2104.96,2529.62,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN00563,2024-02-22,2024-02,Expense,Travel,Local Travel,1033.76,1342.25,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN00546,2024-02-24,2024-02,Expense,Healthcare,Doctor Visit,120.0,619.5,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00533,2024-02-26,2024-02,Expense,Housing,Rent,5661.92,9550.62,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN00537,2024-02-26,2024-02,Expense,Food,Snacks,424.17,2529.62,Credit Card,Credit Card,Need,Local Cafe,Food - Snacks
+TXN00554,2024-02-26,2024-02,Expense,Entertainment,Streaming,2475.21,1204.58,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN00538,2024-02-27,2024-02,Expense,Transport,Metro,1059.51,1789.67,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00555,2024-02-27,2024-02,Expense,Entertainment,Events,252.87,1204.58,UPI,UPI Wallet,Want,Netflix,Entertainment - Events
+TXN00560,2024-02-27,2024-02,Expense,Shopping,Personal Care,570.41,1486.8,Credit Card,Credit Card,Want,Nykaa,Shopping - Personal Care
+TXN00564,2024-02-28,2024-02,Expense,Travel,Tickets,982.12,1342.25,Credit Card,Credit Card,Want,Airline,Travel - Tickets
+TXN00567,2024-03-01,2024-03,Income,Salary,Primary Salary,73500.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Mar 2024
+TXN00568,2024-03-01,2024-03,Income,Freelance,Consulting,5116.84,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Mar 2024
+TXN00577,2024-03-02,2024-03,Expense,Food,Dining Out,456.8,1690.5,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN00576,2024-03-03,2024-03,Expense,Food,Dining Out,374.42,1690.5,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00605,2024-03-03,2024-03,Expense,Travel,Local Travel,3168.99,897.0,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN00569,2024-03-04,2024-03,Income,Interest,Savings Interest,771.26,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Mar 2024
+TXN00581,2024-03-04,2024-03,Expense,Transport,Metro,544.21,897.0,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00604,2024-03-04,2024-03,Expense,Travel,Local Travel,379.64,897.0,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00597,2024-03-06,2024-03,Expense,Entertainment,Streaming,716.62,603.75,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00606,2024-03-07,2024-03,Expense,Travel,Local Travel,184.84,897.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00594,2024-03-08,2024-03,Expense,Entertainment,Events,120.0,603.75,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN00574,2024-03-09,2024-03,Expense,Food,Groceries,282.56,1690.5,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00578,2024-03-09,2024-03,Expense,Transport,Ride Share,2630.88,897.0,Debit Card,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00590,2024-03-09,2024-03,Expense,Education,Courses,2258.23,869.4,UPI,UPI Wallet,Need,Udemy,Education - Courses
+TXN00588,2024-03-10,2024-03,Expense,Education,Certifications,285.1,869.4,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00599,2024-03-10,2024-03,Expense,Shopping,Personal Care,1742.71,1490.4,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Personal Care
+TXN00586,2024-03-11,2024-03,Expense,Healthcare,Medicines,1058.53,1242.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00598,2024-03-11,2024-03,Expense,Shopping,Clothing,150.57,1490.4,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN00584,2024-03-12,2024-03,Expense,Healthcare,Insurance,1396.99,1242.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00600,2024-03-12,2024-03,Expense,Shopping,Electronics,3649.97,1490.4,Credit Card,Credit Card,Want,Nykaa,Shopping - Electronics
+TXN00585,2024-03-13,2024-03,Expense,Healthcare,Medicines,798.82,1242.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00592,2024-03-13,2024-03,Expense,Entertainment,Events,120.0,603.75,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN00603,2024-03-13,2024-03,Expense,Travel,Local Travel,915.29,897.0,UPI,UPI Wallet,Want,Hotel Partner,Travel - Local Travel
+TXN00593,2024-03-14,2024-03,Expense,Entertainment,Movies,1368.75,603.75,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Movies
+TXN00602,2024-03-14,2024-03,Expense,Shopping,Electronics,235.8,1490.4,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00571,2024-03-16,2024-03,Expense,Housing,Maintenance,10511.24,9573.75,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN00609,2024-03-17,2024-03,Savings,Investments,Fixed Deposit,4408.07,4657.5,UPI,UPI Wallet,Saving,Zerodha,Investments - Fixed Deposit
+TXN00575,2024-03-18,2024-03,Expense,Food,Groceries,2850.98,1690.5,Credit Card,Credit Card,Need,Zomato,Food - Groceries
+TXN00601,2024-03-18,2024-03,Expense,Shopping,Clothing,233.51,1490.4,UPI,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN00596,2024-03-20,2024-03,Expense,Entertainment,Movies,1987.65,603.75,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00608,2024-03-20,2024-03,Expense,Travel,Tickets,662.26,897.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Tickets
+TXN00572,2024-03-21,2024-03,Expense,Food,Snacks,120.0,1690.5,Debit Card,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN00589,2024-03-21,2024-03,Expense,Education,Courses,120.0,869.4,Debit Card,UPI Wallet,Need,Book Store,Education - Courses
+TXN00580,2024-03-22,2024-03,Expense,Transport,Fuel,898.59,897.0,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00583,2024-03-22,2024-03,Expense,Transport,Fuel,247.7,897.0,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00579,2024-03-24,2024-03,Expense,Transport,Metro,702.71,897.0,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00582,2024-03-24,2024-03,Expense,Transport,Ride Share,405.59,897.0,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN00573,2024-03-25,2024-03,Expense,Food,Snacks,5565.31,1690.5,Credit Card,Credit Card,Need,Big Bazaar,Food - Snacks
+TXN00595,2024-03-25,2024-03,Expense,Entertainment,Streaming,120.0,603.75,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN00591,2024-03-26,2024-03,Expense,Education,Certifications,1577.95,869.4,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00607,2024-03-26,2024-03,Expense,Travel,Local Travel,353.39,897.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00570,2024-03-27,2024-03,Expense,Housing,Utilities,6692.26,9573.75,UPI,UPI Wallet,Need,Electricity Board,Housing - Utilities
+TXN00610,2024-03-27,2024-03,Savings,Investments,Fixed Deposit,4315.84,4657.5,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Fixed Deposit
+TXN00587,2024-03-28,2024-03,Expense,Education,Books,390.75,869.4,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00611,2024-04-01,2024-04,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Apr 2024
+TXN00630,2024-04-02,2024-04,Expense,Education,Courses,380.45,726.25,Credit Card,Credit Card,Need,Book Store,Education - Courses
+TXN00612,2024-04-03,2024-04,Income,Freelance,Consulting,5515.94,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Apr 2024
+TXN00614,2024-04-03,2024-04,Expense,Housing,Utilities,9582.7,9596.88,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN00623,2024-04-03,2024-04,Expense,Transport,Fuel,400.69,1079.0,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00613,2024-04-04,2024-04,Income,Interest,Savings Interest,897.04,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Apr 2024
+TXN00616,2024-04-04,2024-04,Expense,Food,Groceries,3095.22,2033.5,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00647,2024-04-04,2024-04,Expense,Travel,Tickets,1319.91,1798.33,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN00621,2024-04-06,2024-04,Expense,Transport,Metro,1000.61,1079.0,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00648,2024-04-06,2024-04,Savings,Investments,Fixed Deposit,8454.4,4668.75,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Fixed Deposit
+TXN00625,2024-04-07,2024-04,Expense,Transport,Ride Share,120.0,1079.0,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00634,2024-04-08,2024-04,Expense,Education,Certifications,443.08,726.25,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00637,2024-04-08,2024-04,Expense,Entertainment,Movies,976.41,726.25,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN00640,2024-04-08,2024-04,Expense,Shopping,Electronics,1684.29,1494.0,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN00628,2024-04-09,2024-04,Expense,Healthcare,Doctor Visit,1592.45,1245.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00639,2024-04-09,2024-04,Expense,Entertainment,Movies,728.89,726.25,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN00620,2024-04-11,2024-04,Expense,Food,Snacks,2910.07,2033.5,UPI,UPI Wallet,Need,Zomato,Food - Snacks
+TXN00631,2024-04-11,2024-04,Expense,Education,Courses,722.34,726.25,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00635,2024-04-12,2024-04,Expense,Entertainment,Streaming,1202.68,726.25,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00644,2024-04-12,2024-04,Expense,Shopping,Clothing,942.87,1494.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00636,2024-04-15,2024-04,Expense,Entertainment,Events,504.86,726.25,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN00618,2024-04-17,2024-04,Expense,Food,Groceries,271.95,2033.5,Credit Card,Credit Card,Need,Big Bazaar,Food - Groceries
+TXN00641,2024-04-18,2024-04,Expense,Shopping,Electronics,2323.61,1494.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00627,2024-04-20,2024-04,Expense,Healthcare,Medicines,2689.75,1245.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00629,2024-04-20,2024-04,Expense,Education,Courses,750.6,726.25,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00642,2024-04-20,2024-04,Expense,Shopping,Personal Care,2796.71,1494.0,UPI,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00645,2024-04-20,2024-04,Expense,Travel,Tickets,1148.4,1798.33,Credit Card,Credit Card,Want,Airline,Travel - Tickets
+TXN00643,2024-04-21,2024-04,Expense,Shopping,Electronics,575.96,1494.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00615,2024-04-22,2024-04,Expense,Housing,Rent,7789.82,9596.88,UPI,UPI Wallet,Need,Water Utility,Housing - Rent
+TXN00632,2024-04-22,2024-04,Expense,Education,Courses,848.77,726.25,UPI,UPI Wallet,Need,Udemy,Education - Courses
+TXN00649,2024-04-22,2024-04,Savings,Investments,Mutual Fund SIP,413.04,4668.75,UPI,UPI Wallet,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00624,2024-04-23,2024-04,Expense,Transport,Ride Share,1443.52,1079.0,Credit Card,Credit Card,Need,Ola,Transport - Ride Share
+TXN00619,2024-04-24,2024-04,Expense,Food,Groceries,2870.21,2033.5,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00626,2024-04-24,2024-04,Expense,Healthcare,Doctor Visit,353.23,1245.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00617,2024-04-25,2024-04,Expense,Food,Snacks,732.55,2033.5,Debit Card,UPI Wallet,Need,Zomato,Food - Snacks
+TXN00633,2024-04-27,2024-04,Expense,Education,Books,826.13,726.25,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN00646,2024-04-27,2024-04,Expense,Travel,Local Travel,3821.63,1798.33,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00622,2024-04-28,2024-04,Expense,Transport,Metro,2107.07,1079.0,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00638,2024-04-28,2024-04,Expense,Entertainment,Events,120.0,726.25,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN00684,2024-05-02,2024-05,Expense,Travel,Hotel,1735.13,1802.67,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Hotel
+TXN00650,2024-05-04,2024-05,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for May 2024
+TXN00651,2024-05-05,2024-05,Income,Freelance,Consulting,10245.84,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for May 2024
+TXN00652,2024-05-05,2024-05,Income,Interest,Savings Interest,770.39,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for May 2024
+TXN00661,2024-05-06,2024-05,Expense,Transport,Ride Share,301.3,901.33,Debit Card,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN00686,2024-05-06,2024-05,Expense,Travel,Hotel,388.31,1802.67,Bank Transfer,Savings Account,Want,IRCTC,Travel - Hotel
+TXN00662,2024-05-08,2024-05,Expense,Transport,Metro,476.47,901.33,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00671,2024-05-08,2024-05,Expense,Education,Books,736.57,873.6,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00679,2024-05-08,2024-05,Expense,Entertainment,Movies,897.27,606.67,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN00664,2024-05-09,2024-05,Expense,Transport,Ride Share,120.0,901.33,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN00670,2024-05-09,2024-05,Expense,Education,Books,791.21,873.6,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN00655,2024-05-11,2024-05,Expense,Food,Snacks,2821.46,2548.0,UPI,UPI Wallet,Need,Zomato,Food - Snacks
+TXN00685,2024-05-11,2024-05,Expense,Travel,Tickets,2805.99,1802.67,Credit Card,Credit Card,Want,Airline,Travel - Tickets
+TXN00688,2024-05-11,2024-05,Savings,Investments,Mutual Fund SIP,5274.23,4680.0,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00669,2024-05-12,2024-05,Expense,Education,Books,792.71,873.6,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00676,2024-05-12,2024-05,Expense,Entertainment,Movies,253.26,606.67,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN00681,2024-05-12,2024-05,Expense,Shopping,Clothing,1856.43,1872.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00665,2024-05-13,2024-05,Expense,Healthcare,Medicines,1064.92,936.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00683,2024-05-13,2024-05,Expense,Shopping,Personal Care,1064.88,1872.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00666,2024-05-14,2024-05,Expense,Healthcare,Doctor Visit,1888.91,936.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00656,2024-05-15,2024-05,Expense,Food,Snacks,165.83,2548.0,Credit Card,Credit Card,Need,Local Cafe,Food - Snacks
+TXN00657,2024-05-15,2024-05,Expense,Food,Groceries,1751.5,2548.0,UPI,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00654,2024-05-16,2024-05,Expense,Housing,Utilities,1559.09,9620.0,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN00677,2024-05-16,2024-05,Expense,Entertainment,Events,1112.55,606.67,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00653,2024-05-17,2024-05,Expense,Housing,Rent,19523.99,9620.0,UPI,UPI Wallet,Need,Water Utility,Housing - Rent
+TXN00667,2024-05-17,2024-05,Expense,Healthcare,Medicines,696.76,936.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00673,2024-05-17,2024-05,Expense,Education,Certifications,1092.18,873.6,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00659,2024-05-20,2024-05,Expense,Transport,Ride Share,368.34,901.33,UPI,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00672,2024-05-20,2024-05,Expense,Education,Books,797.84,873.6,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00678,2024-05-21,2024-05,Expense,Entertainment,Events,896.1,606.67,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00658,2024-05-24,2024-05,Expense,Food,Dining Out,5069.02,2548.0,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN00660,2024-05-24,2024-05,Expense,Transport,Fuel,3843.92,901.33,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00663,2024-05-24,2024-05,Expense,Transport,Ride Share,424.6,901.33,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN00668,2024-05-24,2024-05,Expense,Healthcare,Insurance,277.78,936.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00687,2024-05-24,2024-05,Savings,Investments,Fixed Deposit,5357.99,4680.0,Bank Transfer,Savings Account,Saving,Groww,Investments - Fixed Deposit
+TXN00682,2024-05-26,2024-05,Expense,Shopping,Clothing,1530.91,1872.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00674,2024-05-27,2024-05,Expense,Entertainment,Movies,323.86,606.67,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Movies
+TXN00680,2024-05-27,2024-05,Expense,Shopping,Clothing,2616.48,1872.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00675,2024-05-28,2024-05,Expense,Entertainment,Streaming,454.46,606.67,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00707,2024-06-02,2024-06,Expense,Healthcare,Doctor Visit,2404.15,1401.12,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00689,2024-06-03,2024-06,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jun 2024
+TXN00690,2024-06-04,2024-06,Income,Freelance,Consulting,3729.46,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jun 2024
+TXN00691,2024-06-04,2024-06,Income,Interest,Savings Interest,795.6,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jun 2024
+TXN00692,2024-06-04,2024-06,Expense,Housing,Maintenance,3053.82,9643.12,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN00723,2024-06-04,2024-06,Expense,Travel,Tickets,3217.03,1355.25,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Tickets
+TXN00699,2024-06-05,2024-06,Expense,Food,Dining Out,308.52,1702.75,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN00718,2024-06-07,2024-06,Expense,Shopping,Personal Care,3877.84,1876.5,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00701,2024-06-08,2024-06,Expense,Transport,Ride Share,279.34,903.5,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN00705,2024-06-09,2024-06,Expense,Transport,Fuel,731.65,903.5,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00720,2024-06-10,2024-06,Expense,Shopping,Clothing,2595.34,1876.5,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00713,2024-06-13,2024-06,Expense,Entertainment,Movies,416.37,729.75,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN00716,2024-06-13,2024-06,Expense,Entertainment,Movies,414.95,729.75,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN00698,2024-06-15,2024-06,Expense,Food,Dining Out,1167.46,1702.75,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00700,2024-06-16,2024-06,Expense,Transport,Fuel,553.92,903.5,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN00702,2024-06-16,2024-06,Expense,Transport,Ride Share,391.58,903.5,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00722,2024-06-16,2024-06,Expense,Travel,Tickets,120.0,1355.25,Credit Card,Credit Card,Want,IRCTC,Travel - Tickets
+TXN00724,2024-06-16,2024-06,Expense,Travel,Tickets,1467.51,1355.25,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN00714,2024-06-17,2024-06,Expense,Entertainment,Events,1534.21,729.75,Credit Card,Credit Card,Want,Netflix,Entertainment - Events
+TXN00704,2024-06-18,2024-06,Expense,Transport,Ride Share,3393.99,903.5,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN00708,2024-06-18,2024-06,Expense,Healthcare,Doctor Visit,614.13,1401.12,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00726,2024-06-18,2024-06,Savings,Investments,Emergency Fund,11758.12,4691.25,UPI,UPI Wallet,Saving,Bank RD,Investments - Emergency Fund
+TXN00697,2024-06-22,2024-06,Expense,Food,Groceries,1291.18,1702.75,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00703,2024-06-22,2024-06,Expense,Transport,Metro,951.91,903.5,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00712,2024-06-22,2024-06,Expense,Education,Books,136.3,1094.62,Debit Card,UPI Wallet,Need,Coursera,Education - Books
+TXN00715,2024-06-22,2024-06,Expense,Entertainment,Movies,1794.9,729.75,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00717,2024-06-22,2024-06,Expense,Entertainment,Movies,120.0,729.75,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN00696,2024-06-23,2024-06,Expense,Food,Groceries,1332.41,1702.75,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00695,2024-06-24,2024-06,Expense,Food,Groceries,3486.01,1702.75,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00710,2024-06-24,2024-06,Expense,Education,Certifications,120.0,1094.62,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00719,2024-06-24,2024-06,Expense,Shopping,Clothing,885.02,1876.5,UPI,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN00706,2024-06-25,2024-06,Expense,Healthcare,Medicines,447.43,1401.12,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00711,2024-06-25,2024-06,Expense,Education,Certifications,629.99,1094.62,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00693,2024-06-26,2024-06,Expense,Housing,Rent,14737.87,9643.12,UPI,UPI Wallet,Need,Electricity Board,Housing - Rent
+TXN00721,2024-06-26,2024-06,Expense,Shopping,Personal Care,695.64,1876.5,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00694,2024-06-27,2024-06,Expense,Food,Groceries,1113.09,1702.75,Credit Card,Credit Card,Need,Big Bazaar,Food - Groceries
+TXN00709,2024-06-27,2024-06,Expense,Education,Books,2920.17,1094.62,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN00725,2024-06-27,2024-06,Expense,Travel,Hotel,660.58,1355.25,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Hotel
+TXN00727,2024-06-28,2024-06,Savings,Investments,Fixed Deposit,421.22,4691.25,Bank Transfer,Savings Account,Saving,Groww,Investments - Fixed Deposit
+TXN00730,2024-07-01,2024-07,Income,Interest,Savings Interest,890.13,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jul 2024
+TXN00729,2024-07-02,2024-07,Income,Freelance,Consulting,5354.98,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jul 2024
+TXN00728,2024-07-03,2024-07,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jul 2024
+TXN00744,2024-07-04,2024-07,Expense,Healthcare,Doctor Visit,1490.02,702.24,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00753,2024-07-04,2024-07,Expense,Entertainment,Events,930.46,609.58,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN00756,2024-07-04,2024-07,Expense,Entertainment,Movies,438.03,609.58,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00759,2024-07-06,2024-07,Expense,Shopping,Personal Care,1455.39,1254.0,UPI,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN00771,2024-07-06,2024-07,Savings,Investments,Fixed Deposit,4609.34,4702.5,UPI,UPI Wallet,Saving,Bank RD,Investments - Fixed Deposit
+TXN00750,2024-07-07,2024-07,Expense,Education,Certifications,1954.13,1463.0,UPI,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00754,2024-07-08,2024-07,Expense,Entertainment,Movies,395.02,609.58,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Movies
+TXN00758,2024-07-09,2024-07,Expense,Entertainment,Movies,887.09,609.58,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN00769,2024-07-09,2024-07,Expense,Travel,Local Travel,2142.23,1086.8,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Local Travel
+TXN00762,2024-07-12,2024-07,Expense,Shopping,Personal Care,189.94,1254.0,Credit Card,Credit Card,Want,Myntra,Shopping - Personal Care
+TXN00770,2024-07-12,2024-07,Savings,Investments,Mutual Fund SIP,5555.19,4702.5,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00732,2024-07-13,2024-07,Expense,Housing,Maintenance,4659.46,9666.25,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Maintenance
+TXN00743,2024-07-14,2024-07,Expense,Transport,Fuel,855.78,1086.8,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00761,2024-07-14,2024-07,Expense,Shopping,Personal Care,120.0,1254.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00748,2024-07-15,2024-07,Expense,Healthcare,Medicines,651.57,702.24,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN00741,2024-07-16,2024-07,Expense,Transport,Fuel,1785.21,1086.8,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN00745,2024-07-16,2024-07,Expense,Healthcare,Medicines,338.83,702.24,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00738,2024-07-17,2024-07,Expense,Food,Dining Out,1537.69,1706.83,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN00746,2024-07-17,2024-07,Expense,Healthcare,Insurance,692.3,702.24,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00764,2024-07-17,2024-07,Expense,Shopping,Electronics,3387.95,1254.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00752,2024-07-18,2024-07,Expense,Education,Books,1047.52,1463.0,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00768,2024-07-18,2024-07,Expense,Travel,Local Travel,523.16,1086.8,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00740,2024-07-19,2024-07,Expense,Transport,Fuel,1464.84,1086.8,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00747,2024-07-19,2024-07,Expense,Healthcare,Medicines,120.0,702.24,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00765,2024-07-19,2024-07,Expense,Travel,Tickets,608.88,1086.8,Credit Card,Credit Card,Want,IRCTC,Travel - Tickets
+TXN00731,2024-07-20,2024-07,Expense,Housing,Maintenance,18309.96,9666.25,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Maintenance
+TXN00735,2024-07-20,2024-07,Expense,Food,Snacks,189.69,1706.83,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00736,2024-07-20,2024-07,Expense,Food,Groceries,1017.57,1706.83,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00737,2024-07-20,2024-07,Expense,Food,Dining Out,1623.13,1706.83,Credit Card,Credit Card,Need,FreshMart,Food - Dining Out
+TXN00749,2024-07-21,2024-07,Expense,Healthcare,Medicines,794.82,702.24,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Medicines
+TXN00763,2024-07-21,2024-07,Expense,Shopping,Clothing,1933.99,1254.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00755,2024-07-22,2024-07,Expense,Entertainment,Streaming,179.92,609.58,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00767,2024-07-23,2024-07,Expense,Travel,Local Travel,1473.37,1086.8,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN00739,2024-07-24,2024-07,Expense,Transport,Ride Share,1105.76,1086.8,Credit Card,Credit Card,Need,Metro Rail,Transport - Ride Share
+TXN00760,2024-07-24,2024-07,Expense,Shopping,Clothing,120.0,1254.0,Credit Card,Credit Card,Want,Myntra,Shopping - Clothing
+TXN00733,2024-07-25,2024-07,Expense,Food,Snacks,544.14,1706.83,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00766,2024-07-25,2024-07,Expense,Travel,Local Travel,668.74,1086.8,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00757,2024-07-26,2024-07,Expense,Entertainment,Streaming,660.94,609.58,Credit Card,Credit Card,Want,PVR,Entertainment - Streaming
+TXN00742,2024-07-27,2024-07,Expense,Transport,Ride Share,299.11,1086.8,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN00734,2024-07-28,2024-07,Expense,Food,Groceries,4700.46,1706.83,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN00751,2024-07-28,2024-07,Expense,Education,Courses,1579.41,1463.0,Credit Card,Credit Card,Need,Book Store,Education - Courses
+TXN00772,2024-08-01,2024-08,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Aug 2024
+TXN00790,2024-08-02,2024-08,Expense,Education,Certifications,120.0,879.9,UPI,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00774,2024-08-03,2024-08,Income,Interest,Savings Interest,726.58,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Aug 2024
+TXN00773,2024-08-04,2024-08,Income,Freelance,Consulting,9582.49,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Aug 2024
+TXN00788,2024-08-04,2024-08,Expense,Healthcare,Medicines,1988.72,1055.88,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00807,2024-08-05,2024-08,Expense,Travel,Local Travel,418.88,1815.67,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN00784,2024-08-06,2024-08,Expense,Transport,Metro,787.83,1089.4,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00777,2024-08-07,2024-08,Expense,Food,Dining Out,895.93,2566.38,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN00795,2024-08-07,2024-08,Expense,Entertainment,Streaming,120.0,611.04,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00806,2024-08-07,2024-08,Expense,Shopping,Electronics,451.37,1257.0,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN00802,2024-08-08,2024-08,Expense,Shopping,Personal Care,4136.61,1257.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00782,2024-08-09,2024-08,Expense,Transport,Metro,450.78,1089.4,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN00791,2024-08-09,2024-08,Expense,Education,Certifications,2366.93,879.9,Debit Card,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00808,2024-08-09,2024-08,Expense,Travel,Hotel,1081.7,1815.67,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Hotel
+TXN00792,2024-08-10,2024-08,Expense,Education,Courses,1190.39,879.9,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00780,2024-08-12,2024-08,Expense,Food,Groceries,2657.91,2566.38,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00779,2024-08-14,2024-08,Expense,Food,Dining Out,4009.96,2566.38,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00793,2024-08-15,2024-08,Expense,Education,Books,120.0,879.9,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN00799,2024-08-15,2024-08,Expense,Entertainment,Events,1139.85,611.04,Credit Card,Credit Card,Want,Netflix,Entertainment - Events
+TXN00800,2024-08-15,2024-08,Expense,Entertainment,Events,946.58,611.04,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN00801,2024-08-15,2024-08,Expense,Shopping,Clothing,120.0,1257.0,UPI,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN00811,2024-08-15,2024-08,Savings,Investments,Mutual Fund SIP,8170.04,4713.75,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00786,2024-08-16,2024-08,Expense,Healthcare,Insurance,452.0,1055.88,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00803,2024-08-17,2024-08,Expense,Shopping,Electronics,1532.82,1257.0,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Electronics
+TXN00783,2024-08-18,2024-08,Expense,Transport,Fuel,1965.03,1089.4,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN00775,2024-08-19,2024-08,Expense,Housing,Utilities,10024.7,9689.38,UPI,UPI Wallet,Need,City Homes,Housing - Utilities
+TXN00810,2024-08-20,2024-08,Savings,Investments,Fixed Deposit,1837.93,4713.75,UPI,UPI Wallet,Saving,Zerodha,Investments - Fixed Deposit
+TXN00781,2024-08-21,2024-08,Expense,Transport,Fuel,401.63,1089.4,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00776,2024-08-22,2024-08,Expense,Housing,Maintenance,4142.34,9689.38,UPI,UPI Wallet,Need,City Homes,Housing - Maintenance
+TXN00789,2024-08-22,2024-08,Expense,Healthcare,Medicines,1348.48,1055.88,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN00794,2024-08-23,2024-08,Expense,Education,Courses,996.59,879.9,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00804,2024-08-23,2024-08,Expense,Shopping,Personal Care,120.0,1257.0,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN00809,2024-08-23,2024-08,Expense,Travel,Local Travel,4057.15,1815.67,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN00805,2024-08-24,2024-08,Expense,Shopping,Personal Care,1734.65,1257.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN00798,2024-08-25,2024-08,Expense,Entertainment,Movies,158.2,611.04,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00778,2024-08-26,2024-08,Expense,Food,Snacks,835.42,2566.38,Debit Card,UPI Wallet,Need,Zomato,Food - Snacks
+TXN00787,2024-08-27,2024-08,Expense,Healthcare,Doctor Visit,270.13,1055.88,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00785,2024-08-28,2024-08,Expense,Transport,Fuel,1882.99,1089.4,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00796,2024-08-28,2024-08,Expense,Entertainment,Events,1357.58,611.04,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN00797,2024-08-28,2024-08,Expense,Entertainment,Streaming,465.66,611.04,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Streaming
+TXN00812,2024-09-01,2024-09,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Sep 2024
+TXN00814,2024-09-02,2024-09,Income,Interest,Savings Interest,929.91,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Sep 2024
+TXN00834,2024-09-02,2024-09,Expense,Entertainment,Events,1548.39,735.0,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN00838,2024-09-02,2024-09,Expense,Entertainment,Movies,120.0,735.0,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN00813,2024-09-03,2024-09,Income,Freelance,Consulting,3362.28,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Sep 2024
+TXN00825,2024-09-05,2024-09,Expense,Transport,Ride Share,651.13,1365.0,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00823,2024-09-06,2024-09,Expense,Transport,Fuel,3909.42,1365.0,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN00848,2024-09-06,2024-09,Savings,Investments,Fixed Deposit,3731.3,4725.0,Bank Transfer,Savings Account,Saving,Zerodha,Investments - Fixed Deposit
+TXN00815,2024-09-08,2024-09,Expense,Housing,Rent,13732.85,9712.5,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN00837,2024-09-08,2024-09,Expense,Entertainment,Events,1244.43,735.0,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN00818,2024-09-09,2024-09,Expense,Food,Dining Out,2943.6,2058.0,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00822,2024-09-10,2024-09,Expense,Transport,Fuel,1223.75,1365.0,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN00832,2024-09-10,2024-09,Expense,Education,Courses,120.0,1102.5,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00842,2024-09-10,2024-09,Expense,Travel,Local Travel,1810.01,1092.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Local Travel
+TXN00846,2024-09-10,2024-09,Expense,Travel,Tickets,120.0,1092.0,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN00836,2024-09-12,2024-09,Expense,Entertainment,Streaming,160.85,735.0,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00840,2024-09-12,2024-09,Expense,Shopping,Electronics,1647.55,2520.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00827,2024-09-13,2024-09,Expense,Healthcare,Medicines,780.85,945.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00817,2024-09-14,2024-09,Expense,Food,Dining Out,1999.87,2058.0,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00841,2024-09-14,2024-09,Expense,Shopping,Clothing,1311.17,2520.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00824,2024-09-16,2024-09,Expense,Transport,Metro,419.93,1365.0,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN00833,2024-09-16,2024-09,Expense,Education,Courses,3274.74,1102.5,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN00820,2024-09-17,2024-09,Expense,Food,Snacks,1218.72,2058.0,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN00828,2024-09-17,2024-09,Expense,Healthcare,Doctor Visit,1235.55,945.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00843,2024-09-17,2024-09,Expense,Travel,Tickets,251.16,1092.0,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN00845,2024-09-17,2024-09,Expense,Travel,Tickets,387.08,1092.0,Credit Card,Credit Card,Want,IRCTC,Travel - Tickets
+TXN00826,2024-09-18,2024-09,Expense,Healthcare,Insurance,120.0,945.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00821,2024-09-20,2024-09,Expense,Food,Groceries,2496.3,2058.0,UPI,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN00844,2024-09-20,2024-09,Expense,Travel,Hotel,2714.28,1092.0,Credit Card,Credit Card,Want,Airline,Travel - Hotel
+TXN00819,2024-09-23,2024-09,Expense,Food,Snacks,672.08,2058.0,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00835,2024-09-23,2024-09,Expense,Entertainment,Events,638.52,735.0,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN00830,2024-09-25,2024-09,Expense,Education,Certifications,791.35,1102.5,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN00831,2024-09-26,2024-09,Expense,Education,Certifications,465.13,1102.5,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN00839,2024-09-26,2024-09,Expense,Shopping,Clothing,3976.46,2520.0,Credit Card,Credit Card,Want,Nykaa,Shopping - Clothing
+TXN00847,2024-09-26,2024-09,Savings,Investments,Emergency Fund,5571.58,4725.0,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Emergency Fund
+TXN00816,2024-09-27,2024-09,Expense,Housing,Maintenance,6095.43,9712.5,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN00829,2024-09-28,2024-09,Expense,Healthcare,Medicines,2519.36,945.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00849,2024-10-02,2024-10,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Oct 2024
+TXN00854,2024-10-02,2024-10,Expense,Food,Groceries,2554.82,2062.9,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN00870,2024-10-02,2024-10,Expense,Education,Certifications,555.52,736.75,Debit Card,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00881,2024-10-02,2024-10,Expense,Shopping,Electronics,1112.31,1788.41,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00850,2024-10-03,2024-10,Income,Freelance,Consulting,4579.91,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Oct 2024
+TXN00861,2024-10-03,2024-10,Expense,Transport,Metro,729.46,1368.25,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00867,2024-10-03,2024-10,Expense,Healthcare,Insurance,1907.34,757.8,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00851,2024-10-04,2024-10,Income,Interest,Savings Interest,724.1,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Oct 2024
+TXN00855,2024-10-04,2024-10,Expense,Food,Snacks,5710.79,2062.9,Debit Card,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00883,2024-10-06,2024-10,Expense,Travel,Local Travel,2707.72,1614.53,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN00864,2024-10-08,2024-10,Expense,Healthcare,Insurance,120.0,757.8,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN00862,2024-10-09,2024-10,Expense,Transport,Ride Share,4185.73,1368.25,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN00865,2024-10-10,2024-10,Expense,Healthcare,Medicines,1333.24,757.8,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Medicines
+TXN00873,2024-10-12,2024-10,Expense,Education,Certifications,1733.52,736.75,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN00860,2024-10-13,2024-10,Expense,Transport,Fuel,936.43,1368.25,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN00876,2024-10-13,2024-10,Expense,Entertainment,Streaming,1530.84,1086.71,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Streaming
+TXN00885,2024-10-13,2024-10,Expense,Travel,Local Travel,2458.61,1614.53,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN00871,2024-10-14,2024-10,Expense,Education,Courses,349.51,736.75,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN00882,2024-10-14,2024-10,Expense,Shopping,Electronics,3009.06,1788.41,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00852,2024-10-15,2024-10,Expense,Housing,Utilities,8001.99,9735.62,UPI,UPI Wallet,Need,City Homes,Housing - Utilities
+TXN00886,2024-10-15,2024-10,Expense,Travel,Hotel,1618.36,1614.53,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Hotel
+TXN00857,2024-10-16,2024-10,Expense,Food,Dining Out,1205.9,2062.9,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN00859,2024-10-16,2024-10,Expense,Transport,Metro,120.0,1368.25,Debit Card,UPI Wallet,Need,Uber,Transport - Metro
+TXN00874,2024-10-16,2024-10,Expense,Entertainment,Movies,636.46,1086.71,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN00878,2024-10-16,2024-10,Expense,Shopping,Personal Care,457.54,1788.41,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00853,2024-10-17,2024-10,Expense,Housing,Utilities,13523.23,9735.62,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Utilities
+TXN00863,2024-10-17,2024-10,Expense,Healthcare,Doctor Visit,198.13,757.8,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00877,2024-10-17,2024-10,Expense,Entertainment,Streaming,582.28,1086.71,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00888,2024-10-17,2024-10,Savings,Investments,Emergency Fund,3640.1,4736.25,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN00866,2024-10-18,2024-10,Expense,Healthcare,Doctor Visit,630.47,757.8,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00856,2024-10-19,2024-10,Expense,Food,Groceries,167.86,2062.9,Credit Card,Credit Card,Need,Zomato,Food - Groceries
+TXN00868,2024-10-19,2024-10,Expense,Education,Books,665.48,736.75,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN00869,2024-10-19,2024-10,Expense,Education,Courses,388.24,736.75,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN00872,2024-10-21,2024-10,Expense,Education,Certifications,242.42,736.75,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN00887,2024-10-21,2024-10,Savings,Investments,Mutual Fund SIP,4638.06,4736.25,UPI,UPI Wallet,Saving,Groww,Investments - Mutual Fund SIP
+TXN00879,2024-10-22,2024-10,Expense,Shopping,Electronics,3003.21,1788.41,Debit Card,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN00858,2024-10-23,2024-10,Expense,Food,Groceries,485.17,2062.9,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN00884,2024-10-25,2024-10,Expense,Travel,Hotel,1555.48,1614.53,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN00875,2024-10-26,2024-10,Expense,Entertainment,Events,1751.27,1086.71,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN00880,2024-10-28,2024-10,Expense,Shopping,Personal Care,4780.25,1788.41,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00890,2024-11-01,2024-11,Income,Freelance,Consulting,9111.64,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Nov 2024
+TXN00921,2024-11-02,2024-11,Expense,Shopping,Electronics,794.97,1493.88,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Electronics
+TXN00923,2024-11-02,2024-11,Expense,Shopping,Electronics,2539.28,1493.88,Debit Card,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN00891,2024-11-04,2024-11,Income,Interest,Savings Interest,1079.96,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Nov 2024
+TXN00920,2024-11-04,2024-11,Expense,Shopping,Electronics,2531.11,1493.88,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00925,2024-11-04,2024-11,Expense,Travel,Tickets,2200.02,2157.83,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00889,2024-11-05,2024-11,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Nov 2024
+TXN00902,2024-11-05,2024-11,Expense,Transport,Ride Share,320.37,1371.5,Debit Card,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN00904,2024-11-05,2024-11,Expense,Healthcare,Insurance,1040.0,633.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00915,2024-11-06,2024-11,Expense,Entertainment,Streaming,138.89,1089.29,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN00911,2024-11-07,2024-11,Expense,Education,Certifications,2228.48,1107.75,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN00912,2024-11-07,2024-11,Expense,Education,Certifications,297.48,1107.75,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN00893,2024-11-08,2024-11,Expense,Housing,Maintenance,4595.14,9758.75,Bank Transfer,Savings Account,Need,City Homes,Housing - Maintenance
+TXN00906,2024-11-08,2024-11,Expense,Healthcare,Doctor Visit,324.78,633.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN00919,2024-11-08,2024-11,Expense,Shopping,Personal Care,3315.28,1493.88,Credit Card,Credit Card,Want,Myntra,Shopping - Personal Care
+TXN00914,2024-11-09,2024-11,Expense,Entertainment,Movies,1956.05,1089.29,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN00926,2024-11-10,2024-11,Expense,Travel,Local Travel,2522.33,2157.83,Credit Card,Credit Card,Want,IRCTC,Travel - Local Travel
+TXN00928,2024-11-10,2024-11,Savings,Investments,Mutual Fund SIP,2215.86,4747.5,UPI,UPI Wallet,Saving,Groww,Investments - Mutual Fund SIP
+TXN00909,2024-11-11,2024-11,Expense,Healthcare,Doctor Visit,819.42,633.0,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00916,2024-11-11,2024-11,Expense,Entertainment,Events,2307.71,1089.29,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN00901,2024-11-12,2024-11,Expense,Transport,Ride Share,3193.8,1371.5,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN00910,2024-11-12,2024-11,Expense,Education,Courses,1651.72,1107.75,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN00892,2024-11-13,2024-11,Expense,Housing,Maintenance,12683.34,9758.75,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Maintenance
+TXN00899,2024-11-14,2024-11,Expense,Food,Groceries,4280.95,1723.17,Debit Card,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00903,2024-11-14,2024-11,Expense,Transport,Metro,1477.32,1371.5,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00895,2024-11-15,2024-11,Expense,Food,Dining Out,1218.55,1723.17,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00897,2024-11-15,2024-11,Expense,Food,Snacks,1820.32,1723.17,UPI,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN00894,2024-11-18,2024-11,Expense,Food,Dining Out,1422.09,1723.17,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN00900,2024-11-18,2024-11,Expense,Transport,Fuel,287.92,1371.5,Credit Card,Credit Card,Need,Metro Rail,Transport - Fuel
+TXN00924,2024-11-18,2024-11,Expense,Travel,Hotel,3556.95,2157.83,UPI,UPI Wallet,Want,Hotel Partner,Travel - Hotel
+TXN00907,2024-11-19,2024-11,Expense,Healthcare,Medicines,131.28,633.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00927,2024-11-20,2024-11,Savings,Investments,Emergency Fund,4924.28,4747.5,UPI,UPI Wallet,Saving,Bank RD,Investments - Emergency Fund
+TXN00898,2024-11-22,2024-11,Expense,Food,Groceries,354.12,1723.17,UPI,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN00913,2024-11-22,2024-11,Expense,Education,Courses,653.19,1107.75,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN00917,2024-11-25,2024-11,Expense,Entertainment,Streaming,441.06,1089.29,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00908,2024-11-26,2024-11,Expense,Healthcare,Doctor Visit,431.44,633.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN00918,2024-11-26,2024-11,Expense,Shopping,Clothing,847.37,1493.88,Credit Card,Credit Card,Want,Amazon,Shopping - Clothing
+TXN00922,2024-11-26,2024-11,Expense,Shopping,Electronics,1358.23,1493.88,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00905,2024-11-27,2024-11,Expense,Healthcare,Insurance,1027.16,633.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00896,2024-11-28,2024-11,Expense,Food,Snacks,924.6,1723.17,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN00929,2024-12-02,2024-12,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Dec 2024
+TXN00953,2024-12-02,2024-12,Expense,Entertainment,Movies,1632.93,1091.87,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00965,2024-12-02,2024-12,Savings,Investments,Mutual Fund SIP,6701.41,4758.75,UPI,UPI Wallet,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00930,2024-12-04,2024-12,Income,Freelance,Consulting,4637.24,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Dec 2024
+TXN00931,2024-12-04,2024-12,Income,Interest,Savings Interest,1017.35,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Dec 2024
+TXN00955,2024-12-04,2024-12,Expense,Shopping,Personal Care,1514.42,1796.9,UPI,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN00933,2024-12-06,2024-12,Expense,Housing,Utilities,12451.4,9781.88,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Utilities
+TXN00936,2024-12-06,2024-12,Expense,Food,Dining Out,1404.38,2072.7,Debit Card,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN00938,2024-12-07,2024-12,Expense,Food,Snacks,1636.22,2072.7,Credit Card,Credit Card,Need,FreshMart,Food - Snacks
+TXN00952,2024-12-07,2024-12,Expense,Entertainment,Streaming,1041.75,1091.87,Credit Card,Credit Card,Want,Netflix,Entertainment - Streaming
+TXN00942,2024-12-09,2024-12,Expense,Transport,Metro,465.31,1374.75,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN00947,2024-12-09,2024-12,Expense,Education,Books,1217.16,1110.38,Debit Card,UPI Wallet,Need,Book Store,Education - Books
+TXN00962,2024-12-09,2024-12,Expense,Travel,Hotel,2649.77,1622.21,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Hotel
+TXN00957,2024-12-11,2024-12,Expense,Shopping,Electronics,1415.1,1796.9,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN00963,2024-12-12,2024-12,Expense,Travel,Local Travel,120.0,1622.21,Bank Transfer,Savings Account,Want,IRCTC,Travel - Local Travel
+TXN00932,2024-12-13,2024-12,Expense,Housing,Utilities,10892.1,9781.88,UPI,UPI Wallet,Need,Electricity Board,Housing - Utilities
+TXN00951,2024-12-13,2024-12,Expense,Entertainment,Movies,120.0,1091.87,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN00956,2024-12-13,2024-12,Expense,Shopping,Clothing,2537.0,1796.9,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN00961,2024-12-15,2024-12,Expense,Travel,Tickets,2192.96,1622.21,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Tickets
+TXN00959,2024-12-17,2024-12,Expense,Shopping,Electronics,1968.84,1796.9,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00954,2024-12-18,2024-12,Expense,Entertainment,Movies,1396.12,1091.87,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN00941,2024-12-19,2024-12,Expense,Transport,Metro,175.82,1374.75,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN00944,2024-12-19,2024-12,Expense,Healthcare,Medicines,201.28,951.75,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00958,2024-12-19,2024-12,Expense,Shopping,Electronics,3363.8,1796.9,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN00960,2024-12-19,2024-12,Expense,Travel,Hotel,1877.94,1622.21,Bank Transfer,Savings Account,Want,Airline,Travel - Hotel
+TXN00948,2024-12-20,2024-12,Expense,Education,Certifications,120.0,1110.38,UPI,UPI Wallet,Need,Book Store,Education - Certifications
+TXN00950,2024-12-20,2024-12,Expense,Education,Books,1466.77,1110.38,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN00934,2024-12-21,2024-12,Expense,Food,Dining Out,2046.06,2072.7,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN00937,2024-12-21,2024-12,Expense,Food,Groceries,2394.25,2072.7,Credit Card,Credit Card,Need,FreshMart,Food - Groceries
+TXN00964,2024-12-21,2024-12,Savings,Investments,Mutual Fund SIP,2474.09,4758.75,UPI,UPI Wallet,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00939,2024-12-22,2024-12,Expense,Transport,Fuel,2913.06,1374.75,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN00940,2024-12-22,2024-12,Expense,Transport,Fuel,1591.12,1374.75,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN00943,2024-12-23,2024-12,Expense,Healthcare,Insurance,139.6,951.75,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN00946,2024-12-23,2024-12,Expense,Healthcare,Doctor Visit,120.0,951.75,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00935,2024-12-26,2024-12,Expense,Food,Dining Out,2346.21,2072.7,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00945,2024-12-27,2024-12,Expense,Healthcare,Doctor Visit,3444.3,951.75,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN00949,2024-12-27,2024-12,Expense,Education,Certifications,918.63,1110.38,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN00996,2025-01-02,2025-01,Expense,Shopping,Electronics,505.27,1526.4,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN00968,2025-01-03,2025-01,Income,Interest,Savings Interest,1104.45,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jan 2025
+TXN00974,2025-01-03,2025-01,Expense,Transport,Ride Share,587.33,918.67,UPI,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN01003,2025-01-03,2025-01,Savings,Investments,Mutual Fund SIP,768.21,4770.0,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN00967,2025-01-04,2025-01,Income,Freelance,Consulting,4265.47,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jan 2025
+TXN00998,2025-01-04,2025-01,Expense,Travel,Tickets,2155.09,1378.0,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Tickets
+TXN00966,2025-01-05,2025-01,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jan 2025
+TXN00969,2025-01-05,2025-01,Expense,Housing,Rent,11563.77,9805.0,Bank Transfer,Savings Account,Need,Water Utility,Housing - Rent
+TXN00988,2025-01-05,2025-01,Expense,Education,Courses,545.68,890.4,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN00997,2025-01-05,2025-01,Expense,Shopping,Electronics,4039.41,1526.4,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00978,2025-01-06,2025-01,Expense,Transport,Ride Share,1605.2,918.67,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN00999,2025-01-06,2025-01,Expense,Travel,Local Travel,2202.95,1378.0,Credit Card,Credit Card,Want,IRCTC,Travel - Local Travel
+TXN01001,2025-01-06,2025-01,Expense,Travel,Tickets,1072.31,1378.0,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN00980,2025-01-07,2025-01,Expense,Healthcare,Insurance,1845.51,954.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN00976,2025-01-08,2025-01,Expense,Transport,Fuel,981.29,918.67,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN00979,2025-01-09,2025-01,Expense,Transport,Metro,559.59,918.67,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN00991,2025-01-09,2025-01,Expense,Entertainment,Streaming,730.9,927.5,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Streaming
+TXN01002,2025-01-09,2025-01,Savings,Investments,Mutual Fund SIP,8371.14,4770.0,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN00990,2025-01-10,2025-01,Expense,Entertainment,Streaming,2393.07,927.5,Credit Card,Credit Card,Want,PVR,Entertainment - Streaming
+TXN00984,2025-01-12,2025-01,Expense,Education,Books,1113.57,890.4,UPI,UPI Wallet,Need,Coursera,Education - Books
+TXN00975,2025-01-13,2025-01,Expense,Transport,Metro,216.4,918.67,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN00977,2025-01-14,2025-01,Expense,Transport,Metro,1424.35,918.67,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN00992,2025-01-15,2025-01,Expense,Entertainment,Movies,120.0,927.5,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN00982,2025-01-16,2025-01,Expense,Healthcare,Medicines,405.1,954.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00993,2025-01-18,2025-01,Expense,Shopping,Clothing,1151.27,1526.4,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Clothing
+TXN00995,2025-01-18,2025-01,Expense,Shopping,Electronics,1032.84,1526.4,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN00994,2025-01-20,2025-01,Expense,Shopping,Clothing,120.0,1526.4,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Clothing
+TXN00987,2025-01-22,2025-01,Expense,Education,Courses,723.82,890.4,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN00970,2025-01-24,2025-01,Expense,Housing,Maintenance,2588.37,9805.0,Bank Transfer,Savings Account,Need,City Homes,Housing - Maintenance
+TXN00973,2025-01-24,2025-01,Expense,Food,Dining Out,187.35,3462.67,UPI,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN00986,2025-01-24,2025-01,Expense,Education,Courses,120.0,890.4,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN01000,2025-01-25,2025-01,Expense,Travel,Tickets,255.84,1378.0,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN00971,2025-01-26,2025-01,Expense,Food,Dining Out,120.0,3462.67,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN00981,2025-01-26,2025-01,Expense,Healthcare,Medicines,1059.33,954.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN00983,2025-01-26,2025-01,Expense,Healthcare,Medicines,350.14,954.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN00985,2025-01-27,2025-01,Expense,Education,Books,1562.51,890.4,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN00989,2025-01-27,2025-01,Expense,Entertainment,Streaming,720.48,927.5,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN00972,2025-01-28,2025-01,Expense,Food,Snacks,11384.12,3462.67,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN01035,2025-02-02,2025-02,Expense,Shopping,Personal Care,1123.31,1530.0,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN01004,2025-02-03,2025-02,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Feb 2025
+TXN01005,2025-02-03,2025-02,Income,Freelance,Consulting,9906.86,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Feb 2025
+TXN01037,2025-02-04,2025-02,Expense,Shopping,Electronics,950.27,1530.0,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN01006,2025-02-05,2025-02,Income,Interest,Savings Interest,821.5,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Feb 2025
+TXN01020,2025-02-06,2025-02,Expense,Healthcare,Doctor Visit,2128.04,765.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN01023,2025-02-06,2025-02,Expense,Education,Certifications,384.65,743.75,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN01024,2025-02-06,2025-02,Expense,Education,Courses,1538.89,743.75,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN01040,2025-02-07,2025-02,Expense,Travel,Local Travel,420.68,1841.67,Credit Card,Credit Card,Want,IRCTC,Travel - Local Travel
+TXN01008,2025-02-08,2025-02,Expense,Housing,Rent,21597.7,9828.12,UPI,UPI Wallet,Need,Water Utility,Housing - Rent
+TXN01013,2025-02-09,2025-02,Expense,Food,Dining Out,561.75,1735.42,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN01021,2025-02-09,2025-02,Expense,Healthcare,Medicines,1137.62,765.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN01015,2025-02-10,2025-02,Expense,Transport,Ride Share,1766.85,1841.67,UPI,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN01009,2025-02-12,2025-02,Expense,Food,Snacks,2746.41,1735.42,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN01010,2025-02-12,2025-02,Expense,Food,Snacks,120.0,1735.42,Credit Card,Credit Card,Need,Local Cafe,Food - Snacks
+TXN01019,2025-02-12,2025-02,Expense,Healthcare,Medicines,144.01,765.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01031,2025-02-12,2025-02,Expense,Entertainment,Movies,1839.73,743.75,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN01042,2025-02-12,2025-02,Savings,Investments,Fixed Deposit,2321.3,4781.25,UPI,UPI Wallet,Saving,Groww,Investments - Fixed Deposit
+TXN01007,2025-02-13,2025-02,Expense,Housing,Maintenance,298.23,9828.12,Bank Transfer,Savings Account,Need,Water Utility,Housing - Maintenance
+TXN01018,2025-02-13,2025-02,Expense,Healthcare,Doctor Visit,154.33,765.0,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN01025,2025-02-13,2025-02,Expense,Education,Books,148.46,743.75,Debit Card,UPI Wallet,Need,Book Store,Education - Books
+TXN01012,2025-02-14,2025-02,Expense,Food,Snacks,1920.63,1735.42,Debit Card,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN01017,2025-02-14,2025-02,Expense,Transport,Ride Share,2435.07,1841.67,UPI,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN01026,2025-02-14,2025-02,Expense,Education,Courses,120.0,743.75,UPI,UPI Wallet,Need,Book Store,Education - Courses
+TXN01016,2025-02-15,2025-02,Expense,Transport,Ride Share,1102.57,1841.67,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN01028,2025-02-15,2025-02,Expense,Education,Certifications,3033.8,743.75,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN01036,2025-02-15,2025-02,Expense,Shopping,Electronics,778.33,1530.0,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN01022,2025-02-16,2025-02,Expense,Healthcare,Medicines,120.0,765.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01032,2025-02-16,2025-02,Expense,Entertainment,Movies,343.62,743.75,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN01011,2025-02-22,2025-02,Expense,Food,Snacks,4893.66,1735.42,Credit Card,Credit Card,Need,FreshMart,Food - Snacks
+TXN01034,2025-02-22,2025-02,Expense,Shopping,Personal Care,4569.75,1530.0,Debit Card,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN01029,2025-02-25,2025-02,Expense,Entertainment,Events,184.13,743.75,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN01041,2025-02-25,2025-02,Expense,Travel,Hotel,935.04,1841.67,UPI,UPI Wallet,Want,IRCTC,Travel - Hotel
+TXN01033,2025-02-26,2025-02,Expense,Entertainment,Movies,388.69,743.75,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01039,2025-02-26,2025-02,Expense,Travel,Tickets,4657.82,1841.67,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN01014,2025-02-27,2025-02,Expense,Food,Groceries,1021.99,1735.42,Credit Card,Credit Card,Need,Zomato,Food - Groceries
+TXN01027,2025-02-27,2025-02,Expense,Education,Courses,120.0,743.75,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN01030,2025-02-27,2025-02,Expense,Entertainment,Movies,937.25,743.75,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN01043,2025-02-27,2025-02,Savings,Investments,Emergency Fund,5813.66,4781.25,UPI,UPI Wallet,Saving,Bank RD,Investments - Emergency Fund
+TXN01038,2025-02-28,2025-02,Expense,Shopping,Personal Care,152.59,1530.0,UPI,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN01044,2025-03-02,2025-03,Income,Salary,Primary Salary,77910.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Mar 2025
+TXN01057,2025-03-02,2025-03,Expense,Healthcare,Doctor Visit,2037.7,1278.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN01055,2025-03-03,2025-03,Expense,Transport,Fuel,3637.01,1846.0,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN01072,2025-03-03,2025-03,Expense,Shopping,Electronics,2511.14,1533.6,Credit Card,Credit Card,Want,Nykaa,Shopping - Electronics
+TXN01045,2025-03-04,2025-03,Income,Freelance,Consulting,6808.11,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Mar 2025
+TXN01046,2025-03-04,2025-03,Income,Interest,Savings Interest,839.5,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Mar 2025
+TXN01049,2025-03-04,2025-03,Expense,Food,Snacks,2302.67,2087.4,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN01052,2025-03-04,2025-03,Expense,Food,Snacks,132.13,2087.4,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN01053,2025-03-04,2025-03,Expense,Food,Groceries,758.92,2087.4,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN01056,2025-03-04,2025-03,Expense,Transport,Metro,120.0,1846.0,Debit Card,UPI Wallet,Need,Uber,Transport - Metro
+TXN01051,2025-03-05,2025-03,Expense,Food,Snacks,5850.34,2087.4,Debit Card,UPI Wallet,Need,Zomato,Food - Snacks
+TXN01059,2025-03-06,2025-03,Expense,Healthcare,Insurance,1395.36,1278.0,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Insurance
+TXN01065,2025-03-06,2025-03,Expense,Education,Certifications,120.0,745.5,Credit Card,Credit Card,Need,Coursera,Education - Certifications
+TXN01058,2025-03-07,2025-03,Expense,Healthcare,Doctor Visit,293.13,1278.0,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN01077,2025-03-11,2025-03,Savings,Investments,Emergency Fund,9013.61,4792.5,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Emergency Fund
+TXN01062,2025-03-14,2025-03,Expense,Education,Certifications,120.0,745.5,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN01063,2025-03-14,2025-03,Expense,Education,Books,585.95,745.5,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN01076,2025-03-14,2025-03,Expense,Travel,Tickets,490.95,1846.0,Bank Transfer,Savings Account,Want,Airline,Travel - Tickets
+TXN01078,2025-03-16,2025-03,Savings,Investments,Mutual Fund SIP,552.02,4792.5,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN01075,2025-03-17,2025-03,Expense,Travel,Tickets,120.0,1846.0,Credit Card,Credit Card,Want,IRCTC,Travel - Tickets
+TXN01064,2025-03-18,2025-03,Expense,Education,Certifications,1114.11,745.5,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN01061,2025-03-19,2025-03,Expense,Education,Certifications,2093.85,745.5,UPI,UPI Wallet,Need,Book Store,Education - Certifications
+TXN01047,2025-03-20,2025-03,Expense,Housing,Utilities,12182.12,9851.25,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN01068,2025-03-20,2025-03,Expense,Entertainment,Movies,120.0,1242.5,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01054,2025-03-22,2025-03,Expense,Transport,Metro,1406.64,1846.0,Debit Card,UPI Wallet,Need,Uber,Transport - Metro
+TXN01060,2025-03-23,2025-03,Expense,Education,Books,644.12,745.5,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN01074,2025-03-23,2025-03,Expense,Travel,Local Travel,4205.54,1846.0,UPI,UPI Wallet,Want,Airline,Travel - Local Travel
+TXN01050,2025-03-24,2025-03,Expense,Food,Snacks,1013.06,2087.4,Credit Card,Credit Card,Need,Zomato,Food - Snacks
+TXN01048,2025-03-25,2025-03,Expense,Housing,Utilities,10471.68,9851.25,Bank Transfer,Savings Account,Need,Water Utility,Housing - Utilities
+TXN01067,2025-03-25,2025-03,Expense,Entertainment,Movies,3288.93,1242.5,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01069,2025-03-25,2025-03,Expense,Shopping,Electronics,514.96,1533.6,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN01070,2025-03-26,2025-03,Expense,Shopping,Clothing,2312.97,1533.6,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN01066,2025-03-27,2025-03,Expense,Entertainment,Movies,708.78,1242.5,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN01071,2025-03-28,2025-03,Expense,Shopping,Clothing,2449.66,1533.6,Credit Card,Credit Card,Want,Nykaa,Shopping - Clothing
+TXN01073,2025-03-28,2025-03,Expense,Shopping,Personal Care,1036.51,1533.6,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN01081,2025-04-02,2025-04,Income,Interest,Savings Interest,1051.99,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Apr 2025
+TXN01086,2025-04-02,2025-04,Expense,Food,Snacks,1685.46,2092.3,UPI,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN01106,2025-04-02,2025-04,Expense,Entertainment,Events,120.0,622.71,Credit Card,Credit Card,Want,Netflix,Entertainment - Events
+TXN01083,2025-04-03,2025-04,Expense,Housing,Maintenance,15603.25,9874.37,UPI,UPI Wallet,Need,Water Utility,Housing - Maintenance
+TXN01100,2025-04-03,2025-04,Expense,Education,Certifications,193.16,896.7,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN01119,2025-04-03,2025-04,Savings,Investments,Mutual Fund SIP,4562.72,4803.75,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN01080,2025-04-04,2025-04,Income,Freelance,Consulting,3933.5,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Apr 2025
+TXN01084,2025-04-04,2025-04,Expense,Food,Groceries,1032.8,2092.3,Debit Card,UPI Wallet,Need,Local Cafe,Food - Groceries
+TXN01109,2025-04-04,2025-04,Expense,Shopping,Clothing,3442.2,1537.2,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN01079,2025-04-05,2025-04,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Apr 2025
+TXN01099,2025-04-05,2025-04,Expense,Education,Certifications,1777.03,896.7,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN01095,2025-04-06,2025-04,Expense,Healthcare,Doctor Visit,120.0,768.6,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Doctor Visit
+TXN01103,2025-04-06,2025-04,Expense,Entertainment,Movies,757.64,622.71,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01107,2025-04-06,2025-04,Expense,Entertainment,Streaming,490.96,622.71,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN01112,2025-04-06,2025-04,Expense,Shopping,Clothing,120.0,1537.2,Credit Card,Credit Card,Want,Myntra,Shopping - Clothing
+TXN01118,2025-04-06,2025-04,Expense,Travel,Local Travel,735.79,925.17,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Local Travel
+TXN01091,2025-04-08,2025-04,Expense,Transport,Metro,1418.52,1850.33,Credit Card,Credit Card,Need,HP Fuel,Transport - Metro
+TXN01094,2025-04-09,2025-04,Expense,Healthcare,Insurance,1112.6,768.6,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01111,2025-04-11,2025-04,Expense,Shopping,Personal Care,1419.52,1537.2,Credit Card,Credit Card,Want,Myntra,Shopping - Personal Care
+TXN01089,2025-04-13,2025-04,Expense,Transport,Fuel,2850.32,1850.33,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01101,2025-04-13,2025-04,Expense,Education,Books,124.0,896.7,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN01116,2025-04-13,2025-04,Expense,Travel,Local Travel,222.16,925.17,Bank Transfer,Savings Account,Want,Hotel Partner,Travel - Local Travel
+TXN01085,2025-04-14,2025-04,Expense,Food,Groceries,3734.36,2092.3,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN01097,2025-04-15,2025-04,Expense,Education,Courses,2575.56,896.7,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN01114,2025-04-16,2025-04,Expense,Travel,Local Travel,166.16,925.17,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN01120,2025-04-16,2025-04,Savings,Investments,Mutual Fund SIP,3688.71,4803.75,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN01088,2025-04-17,2025-04,Expense,Food,Groceries,4445.93,2092.3,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Groceries
+TXN01093,2025-04-17,2025-04,Expense,Healthcare,Doctor Visit,272.74,768.6,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Doctor Visit
+TXN01115,2025-04-17,2025-04,Expense,Travel,Local Travel,377.95,925.17,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Local Travel
+TXN01090,2025-04-20,2025-04,Expense,Transport,Ride Share,1047.27,1850.33,UPI,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN01096,2025-04-21,2025-04,Expense,Healthcare,Medicines,298.18,768.6,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01082,2025-04-22,2025-04,Expense,Housing,Rent,7924.38,9874.37,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN01104,2025-04-22,2025-04,Expense,Entertainment,Movies,1801.5,622.71,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN01105,2025-04-22,2025-04,Expense,Entertainment,Movies,1050.26,622.71,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN01087,2025-04-23,2025-04,Expense,Food,Snacks,120.93,2092.3,Credit Card,Credit Card,Need,Zomato,Food - Snacks
+TXN01110,2025-04-23,2025-04,Expense,Shopping,Electronics,1530.55,1537.2,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN01098,2025-04-24,2025-04,Expense,Education,Certifications,120.0,896.7,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN01102,2025-04-26,2025-04,Expense,Entertainment,Events,149.51,622.71,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN01108,2025-04-27,2025-04,Expense,Shopping,Electronics,1698.57,1537.2,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN01092,2025-04-28,2025-04,Expense,Healthcare,Insurance,1774.77,768.6,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Insurance
+TXN01113,2025-04-28,2025-04,Expense,Travel,Tickets,3223.66,925.17,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN01117,2025-04-28,2025-04,Expense,Travel,Hotel,867.42,925.17,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN01122,2025-05-02,2025-05,Income,Freelance,Consulting,10817.62,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for May 2025
+TXN01127,2025-05-02,2025-05,Expense,Food,Groceries,2124.51,2621.5,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN01133,2025-05-02,2025-05,Expense,Transport,Ride Share,1070.45,927.33,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN01137,2025-05-02,2025-05,Expense,Healthcare,Insurance,2608.62,963.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01123,2025-05-03,2025-05,Income,Interest,Savings Interest,1112.91,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for May 2025
+TXN01157,2025-05-04,2025-05,Expense,Travel,Local Travel,500.08,927.33,UPI,UPI Wallet,Want,Hotel Partner,Travel - Local Travel
+TXN01121,2025-05-05,2025-05,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for May 2025
+TXN01136,2025-05-05,2025-05,Expense,Healthcare,Doctor Visit,763.86,963.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01144,2025-05-06,2025-05,Expense,Entertainment,Streaming,660.26,624.17,UPI,UPI Wallet,Want,Spotify,Entertainment - Streaming
+TXN01145,2025-05-07,2025-05,Expense,Entertainment,Movies,2412.46,624.17,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01150,2025-05-07,2025-05,Expense,Shopping,Clothing,3253.09,1540.8,UPI,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN01161,2025-05-07,2025-05,Savings,Investments,Fixed Deposit,4983.8,4815.0,UPI,UPI Wallet,Saving,Groww,Investments - Fixed Deposit
+TXN01139,2025-05-08,2025-05,Expense,Healthcare,Insurance,418.68,963.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN01154,2025-05-09,2025-05,Expense,Travel,Local Travel,1241.74,927.33,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN01158,2025-05-09,2025-05,Expense,Travel,Hotel,670.24,927.33,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Hotel
+TXN01159,2025-05-10,2025-05,Expense,Travel,Tickets,1531.05,927.33,UPI,UPI Wallet,Want,IRCTC,Travel - Tickets
+TXN01138,2025-05-11,2025-05,Expense,Healthcare,Insurance,850.1,963.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01140,2025-05-11,2025-05,Expense,Education,Certifications,671.15,1498.0,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN01152,2025-05-11,2025-05,Expense,Shopping,Electronics,123.91,1540.8,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN01149,2025-05-12,2025-05,Expense,Shopping,Personal Care,1480.4,1540.8,Credit Card,Credit Card,Want,Amazon,Shopping - Personal Care
+TXN01129,2025-05-13,2025-05,Expense,Food,Dining Out,420.64,2621.5,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN01128,2025-05-14,2025-05,Expense,Food,Snacks,2137.89,2621.5,Debit Card,UPI Wallet,Need,Zomato,Food - Snacks
+TXN01151,2025-05-14,2025-05,Expense,Shopping,Clothing,1526.07,1540.8,UPI,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN01155,2025-05-14,2025-05,Expense,Travel,Hotel,400.72,927.33,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN01126,2025-05-15,2025-05,Expense,Food,Snacks,6196.97,2621.5,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN01141,2025-05-15,2025-05,Expense,Education,Courses,775.6,1498.0,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN01146,2025-05-15,2025-05,Expense,Entertainment,Events,120.0,624.17,UPI,UPI Wallet,Want,Netflix,Entertainment - Events
+TXN01143,2025-05-17,2025-05,Expense,Entertainment,Movies,168.15,624.17,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN01124,2025-05-18,2025-05,Expense,Housing,Maintenance,7017.87,9897.5,UPI,UPI Wallet,Need,Electricity Board,Housing - Maintenance
+TXN01130,2025-05-19,2025-05,Expense,Transport,Fuel,2219.27,927.33,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN01135,2025-05-19,2025-05,Expense,Transport,Fuel,337.88,927.33,Credit Card,Credit Card,Need,Uber,Transport - Fuel
+TXN01142,2025-05-19,2025-05,Expense,Education,Certifications,3131.64,1498.0,Debit Card,UPI Wallet,Need,Book Store,Education - Certifications
+TXN01148,2025-05-20,2025-05,Expense,Entertainment,Events,945.42,624.17,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN01160,2025-05-20,2025-05,Savings,Investments,Fixed Deposit,4318.91,4815.0,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Fixed Deposit
+TXN01125,2025-05-22,2025-05,Expense,Housing,Rent,11717.53,9897.5,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN01147,2025-05-23,2025-05,Expense,Entertainment,Events,182.3,624.17,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN01134,2025-05-24,2025-05,Expense,Transport,Metro,939.67,927.33,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN01132,2025-05-27,2025-05,Expense,Transport,Fuel,1380.06,927.33,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01153,2025-05-27,2025-05,Expense,Shopping,Electronics,1329.84,1540.8,Credit Card,Credit Card,Want,Reliance Digital,Shopping - Electronics
+TXN01156,2025-05-27,2025-05,Expense,Travel,Tickets,876.83,927.33,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Tickets
+TXN01131,2025-05-28,2025-05,Expense,Transport,Metro,182.09,927.33,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN01162,2025-06-01,2025-06,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jun 2025
+TXN01163,2025-06-01,2025-06,Income,Freelance,Consulting,4772.69,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jun 2025
+TXN01164,2025-06-02,2025-06,Income,Interest,Savings Interest,735.78,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jun 2025
+TXN01170,2025-06-02,2025-06,Expense,Food,Dining Out,3133.6,2627.62,Debit Card,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN01185,2025-06-03,2025-06,Expense,Entertainment,Events,1226.97,938.44,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
+TXN01193,2025-06-04,2025-06,Expense,Shopping,Electronics,1521.51,1544.4,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN01194,2025-06-04,2025-06,Expense,Travel,Local Travel,120.0,1115.4,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Local Travel
+TXN01177,2025-06-05,2025-06,Expense,Healthcare,Insurance,1475.0,1081.08,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01176,2025-06-06,2025-06,Expense,Transport,Metro,1372.96,929.5,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01184,2025-06-06,2025-06,Expense,Education,Courses,2135.22,1126.12,UPI,UPI Wallet,Need,Udemy,Education - Courses
+TXN01192,2025-06-06,2025-06,Expense,Shopping,Electronics,2402.42,1544.4,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN01200,2025-06-06,2025-06,Savings,Investments,Emergency Fund,8610.14,4826.25,Bank Transfer,Savings Account,Saving,Groww,Investments - Emergency Fund
+TXN01181,2025-06-07,2025-06,Expense,Education,Books,434.83,1126.12,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN01186,2025-06-07,2025-06,Expense,Entertainment,Streaming,260.35,938.44,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Streaming
+TXN01189,2025-06-07,2025-06,Expense,Shopping,Electronics,1151.54,1544.4,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN01183,2025-06-08,2025-06,Expense,Education,Courses,190.66,1126.12,Debit Card,UPI Wallet,Need,Udemy,Education - Courses
+TXN01187,2025-06-09,2025-06,Expense,Entertainment,Movies,1464.36,938.44,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN01195,2025-06-09,2025-06,Expense,Travel,Hotel,1279.47,1115.4,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Hotel
+TXN01199,2025-06-09,2025-06,Savings,Investments,Fixed Deposit,2771.86,4826.25,UPI,UPI Wallet,Saving,Groww,Investments - Fixed Deposit
+TXN01172,2025-06-10,2025-06,Expense,Transport,Ride Share,682.19,929.5,Credit Card,Credit Card,Need,Ola,Transport - Ride Share
+TXN01169,2025-06-11,2025-06,Expense,Food,Dining Out,398.54,2627.62,Debit Card,UPI Wallet,Need,Local Cafe,Food - Dining Out
+TXN01171,2025-06-11,2025-06,Expense,Transport,Fuel,2413.52,929.5,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN01190,2025-06-12,2025-06,Expense,Shopping,Electronics,242.29,1544.4,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN01173,2025-06-13,2025-06,Expense,Transport,Metro,688.1,929.5,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01175,2025-06-13,2025-06,Expense,Transport,Fuel,161.95,929.5,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN01178,2025-06-13,2025-06,Expense,Healthcare,Insurance,403.46,1081.08,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01188,2025-06-13,2025-06,Expense,Entertainment,Streaming,1696.14,938.44,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN01165,2025-06-16,2025-06,Expense,Housing,Rent,3065.93,9920.62,UPI,UPI Wallet,Need,City Homes,Housing - Rent
+TXN01168,2025-06-17,2025-06,Expense,Food,Groceries,6181.51,2627.62,Credit Card,Credit Card,Need,Big Bazaar,Food - Groceries
+TXN01166,2025-06-19,2025-06,Expense,Housing,Utilities,15535.98,9920.62,Bank Transfer,Savings Account,Need,Water Utility,Housing - Utilities
+TXN01174,2025-06-21,2025-06,Expense,Transport,Ride Share,180.27,929.5,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN01182,2025-06-22,2025-06,Expense,Education,Books,2280.47,1126.12,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN01198,2025-06-22,2025-06,Expense,Travel,Tickets,120.0,1115.4,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN01179,2025-06-23,2025-06,Expense,Healthcare,Medicines,1375.88,1081.08,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN01191,2025-06-25,2025-06,Expense,Shopping,Clothing,1006.89,1544.4,UPI,UPI Wallet,Want,Myntra,Shopping - Clothing
+TXN01167,2025-06-26,2025-06,Expense,Food,Groceries,2218.25,2627.62,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN01180,2025-06-26,2025-06,Expense,Healthcare,Medicines,556.69,1081.08,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN01196,2025-06-28,2025-06,Expense,Travel,Hotel,3791.59,1115.4,UPI,UPI Wallet,Want,IRCTC,Travel - Hotel
+TXN01197,2025-06-28,2025-06,Expense,Travel,Tickets,602.55,1115.4,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN01202,2025-07-01,2025-07,Income,Freelance,Consulting,4793.93,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Jul 2025
+TXN01206,2025-07-02,2025-07,Expense,Food,Dining Out,1590.05,2107.0,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN01212,2025-07-02,2025-07,Expense,Transport,Fuel,124.49,931.67,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN01203,2025-07-03,2025-07,Income,Interest,Savings Interest,1061.27,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Jul 2025
+TXN01216,2025-07-03,2025-07,Expense,Transport,Ride Share,489.7,931.67,Credit Card,Credit Card,Need,HP Fuel,Transport - Ride Share
+TXN01201,2025-07-05,2025-07,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Jul 2025
+TXN01223,2025-07-05,2025-07,Expense,Education,Certifications,1203.01,903.0,Debit Card,UPI Wallet,Need,Udemy,Education - Certifications
+TXN01228,2025-07-05,2025-07,Expense,Entertainment,Movies,626.78,627.08,UPI,UPI Wallet,Want,Spotify,Entertainment - Movies
+TXN01229,2025-07-05,2025-07,Expense,Entertainment,Movies,423.8,627.08,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN01242,2025-07-06,2025-07,Expense,Travel,Tickets,949.71,1118.0,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Tickets
+TXN01222,2025-07-07,2025-07,Expense,Healthcare,Medicines,120.0,722.4,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Medicines
+TXN01226,2025-07-07,2025-07,Expense,Education,Books,431.81,903.0,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN01219,2025-07-08,2025-07,Expense,Healthcare,Doctor Visit,1426.46,722.4,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN01239,2025-07-08,2025-07,Expense,Travel,Tickets,1606.04,1118.0,UPI,UPI Wallet,Want,Airline,Travel - Tickets
+TXN01240,2025-07-08,2025-07,Expense,Travel,Hotel,953.35,1118.0,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Hotel
+TXN01243,2025-07-08,2025-07,Expense,Travel,Hotel,647.57,1118.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Hotel
+TXN01208,2025-07-09,2025-07,Expense,Food,Dining Out,228.24,2107.0,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN01245,2025-07-10,2025-07,Savings,Investments,Fixed Deposit,9225.19,4837.5,Bank Transfer,Savings Account,Saving,Groww,Investments - Fixed Deposit
+TXN01241,2025-07-11,2025-07,Expense,Travel,Hotel,499.21,1118.0,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Hotel
+TXN01211,2025-07-12,2025-07,Expense,Transport,Ride Share,745.08,931.67,UPI,UPI Wallet,Need,Ola,Transport - Ride Share
+TXN01237,2025-07-12,2025-07,Expense,Shopping,Electronics,4134.15,1548.0,Debit Card,UPI Wallet,Want,Myntra,Shopping - Electronics
+TXN01209,2025-07-13,2025-07,Expense,Food,Dining Out,3592.1,2107.0,Debit Card,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN01210,2025-07-13,2025-07,Expense,Food,Snacks,416.29,2107.0,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN01220,2025-07-13,2025-07,Expense,Healthcare,Insurance,943.7,722.4,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01232,2025-07-13,2025-07,Expense,Entertainment,Movies,1421.36,627.08,Credit Card,Credit Card,Want,Spotify,Entertainment - Movies
+TXN01204,2025-07-14,2025-07,Expense,Housing,Utilities,7207.22,9943.75,Bank Transfer,Savings Account,Need,City Homes,Housing - Utilities
+TXN01225,2025-07-14,2025-07,Expense,Education,Books,120.0,903.0,Credit Card,Credit Card,Need,Udemy,Education - Books
+TXN01207,2025-07-16,2025-07,Expense,Food,Snacks,6009.49,2107.0,Debit Card,UPI Wallet,Need,Zomato,Food - Snacks
+TXN01214,2025-07-17,2025-07,Expense,Transport,Metro,1490.95,931.67,UPI,UPI Wallet,Need,Metro Rail,Transport - Metro
+TXN01221,2025-07-17,2025-07,Expense,Healthcare,Doctor Visit,1091.02,722.4,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01227,2025-07-18,2025-07,Expense,Education,Books,1337.9,903.0,UPI,UPI Wallet,Need,Udemy,Education - Books
+TXN01244,2025-07-18,2025-07,Savings,Investments,Emergency Fund,556.06,4837.5,UPI,UPI Wallet,Saving,Groww,Investments - Emergency Fund
+TXN01218,2025-07-19,2025-07,Expense,Healthcare,Insurance,120.0,722.4,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Insurance
+TXN01234,2025-07-19,2025-07,Expense,Shopping,Electronics,1741.23,1548.0,UPI,UPI Wallet,Want,Nykaa,Shopping - Electronics
+TXN01235,2025-07-19,2025-07,Expense,Shopping,Personal Care,742.81,1548.0,UPI,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01213,2025-07-20,2025-07,Expense,Transport,Ride Share,251.56,931.67,UPI,UPI Wallet,Need,Uber,Transport - Ride Share
+TXN01205,2025-07-21,2025-07,Expense,Housing,Utilities,9001.4,9943.75,Bank Transfer,Savings Account,Need,City Homes,Housing - Utilities
+TXN01215,2025-07-22,2025-07,Expense,Transport,Fuel,2254.3,931.67,UPI,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN01231,2025-07-22,2025-07,Expense,Entertainment,Streaming,192.79,627.08,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN01224,2025-07-24,2025-07,Expense,Education,Certifications,877.71,903.0,Debit Card,UPI Wallet,Need,Coursera,Education - Certifications
+TXN01217,2025-07-25,2025-07,Expense,Healthcare,Insurance,120.0,722.4,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01233,2025-07-25,2025-07,Expense,Entertainment,Events,470.26,627.08,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN01230,2025-07-27,2025-07,Expense,Entertainment,Streaming,627.64,627.08,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN01238,2025-07-27,2025-07,Expense,Shopping,Clothing,553.19,1548.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN01236,2025-07-28,2025-07,Expense,Shopping,Clothing,518.64,1548.0,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Clothing
+TXN01248,2025-08-01,2025-08,Income,Interest,Savings Interest,886.85,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Aug 2025
+TXN01260,2025-08-02,2025-08,Expense,Healthcare,Doctor Visit,1315.75,724.08,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN01276,2025-08-02,2025-08,Expense,Shopping,Electronics,2193.03,1293.0,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN01257,2025-08-03,2025-08,Expense,Transport,Fuel,120.0,1120.6,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN01274,2025-08-03,2025-08,Expense,Entertainment,Movies,579.83,754.25,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN01284,2025-08-03,2025-08,Expense,Travel,Local Travel,334.37,1120.6,UPI,UPI Wallet,Want,Airline,Travel - Local Travel
+TXN01287,2025-08-03,2025-08,Savings,Investments,Emergency Fund,5748.06,4848.75,Bank Transfer,Savings Account,Saving,Groww,Investments - Emergency Fund
+TXN01246,2025-08-04,2025-08,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Aug 2025
+TXN01256,2025-08-04,2025-08,Expense,Transport,Metro,1047.07,1120.6,Debit Card,UPI Wallet,Need,Uber,Transport - Metro
+TXN01247,2025-08-05,2025-08,Income,Freelance,Consulting,10017.04,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Aug 2025
+TXN01272,2025-08-06,2025-08,Expense,Entertainment,Movies,240.59,754.25,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN01273,2025-08-06,2025-08,Expense,Entertainment,Events,1302.0,754.25,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN01286,2025-08-06,2025-08,Expense,Travel,Tickets,848.53,1120.6,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN01254,2025-08-07,2025-08,Expense,Food,Dining Out,4604.0,2639.87,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN01279,2025-08-07,2025-08,Expense,Shopping,Clothing,811.66,1293.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Clothing
+TXN01250,2025-08-08,2025-08,Expense,Housing,Rent,16161.01,9966.88,Bank Transfer,Savings Account,Need,Water Utility,Housing - Rent
+TXN01264,2025-08-10,2025-08,Expense,Healthcare,Medicines,915.28,724.08,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01259,2025-08-12,2025-08,Expense,Transport,Metro,1294.8,1120.6,Credit Card,Credit Card,Need,Uber,Transport - Metro
+TXN01269,2025-08-13,2025-08,Expense,Education,Courses,810.48,905.1,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN01281,2025-08-13,2025-08,Expense,Shopping,Electronics,127.37,1293.0,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN01283,2025-08-13,2025-08,Expense,Travel,Hotel,844.37,1120.6,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN01253,2025-08-14,2025-08,Expense,Food,Snacks,810.8,2639.87,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Snacks
+TXN01258,2025-08-15,2025-08,Expense,Transport,Fuel,779.77,1120.6,Debit Card,UPI Wallet,Need,Ola,Transport - Fuel
+TXN01282,2025-08-15,2025-08,Expense,Travel,Local Travel,1736.46,1120.6,UPI,UPI Wallet,Want,MakeMyTrip,Travel - Local Travel
+TXN01261,2025-08-16,2025-08,Expense,Healthcare,Medicines,472.08,724.08,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01266,2025-08-16,2025-08,Expense,Education,Courses,373.35,905.1,Credit Card,Credit Card,Need,Udemy,Education - Courses
+TXN01268,2025-08-17,2025-08,Expense,Education,Books,1600.69,905.1,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN01280,2025-08-17,2025-08,Expense,Shopping,Electronics,1480.89,1293.0,Credit Card,Credit Card,Want,Nykaa,Shopping - Electronics
+TXN01252,2025-08-18,2025-08,Expense,Food,Dining Out,716.97,2639.87,Credit Card,Credit Card,Need,FreshMart,Food - Dining Out
+TXN01288,2025-08-18,2025-08,Savings,Investments,Emergency Fund,4392.34,4848.75,UPI,UPI Wallet,Saving,Zerodha,Investments - Emergency Fund
+TXN01267,2025-08-20,2025-08,Expense,Education,Certifications,179.86,905.1,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN01278,2025-08-20,2025-08,Expense,Shopping,Personal Care,150.44,1293.0,Credit Card,Credit Card,Want,Nykaa,Shopping - Personal Care
+TXN01249,2025-08-22,2025-08,Expense,Housing,Maintenance,4739.83,9966.88,UPI,UPI Wallet,Need,City Homes,Housing - Maintenance
+TXN01263,2025-08-22,2025-08,Expense,Healthcare,Doctor Visit,486.07,724.08,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01255,2025-08-23,2025-08,Expense,Transport,Metro,2731.38,1120.6,Credit Card,Credit Card,Need,Ola,Transport - Metro
+TXN01275,2025-08-23,2025-08,Expense,Entertainment,Streaming,209.22,754.25,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN01251,2025-08-25,2025-08,Expense,Food,Dining Out,6286.82,2639.87,Credit Card,Credit Card,Need,Big Bazaar,Food - Dining Out
+TXN01262,2025-08-26,2025-08,Expense,Healthcare,Medicines,573.4,724.08,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Medicines
+TXN01285,2025-08-26,2025-08,Expense,Travel,Tickets,1064.88,1120.6,Bank Transfer,Savings Account,Want,MakeMyTrip,Travel - Tickets
+TXN01265,2025-08-28,2025-08,Expense,Healthcare,Doctor Visit,120.0,724.08,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Doctor Visit
+TXN01270,2025-08-28,2025-08,Expense,Education,Courses,832.1,905.1,UPI,UPI Wallet,Need,Coursera,Education - Courses
+TXN01271,2025-08-28,2025-08,Expense,Entertainment,Events,623.48,754.25,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN01277,2025-08-28,2025-08,Expense,Shopping,Personal Care,1065.42,1293.0,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN01289,2025-09-01,2025-09,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Sep 2025
+TXN01291,2025-09-02,2025-09,Income,Interest,Savings Interest,1096.42,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Sep 2025
+TXN01298,2025-09-02,2025-09,Expense,Transport,Fuel,2098.01,936.0,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01330,2025-09-02,2025-09,Savings,Investments,Emergency Fund,3341.39,4860.0,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Emergency Fund
+TXN01290,2025-09-03,2025-09,Income,Freelance,Consulting,4168.98,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Sep 2025
+TXN01311,2025-09-03,2025-09,Expense,Education,Books,168.09,1134.0,Credit Card,Credit Card,Need,Udemy,Education - Books
+TXN01317,2025-09-03,2025-09,Expense,Entertainment,Streaming,638.63,630.0,UPI,UPI Wallet,Want,PVR,Entertainment - Streaming
+TXN01316,2025-09-04,2025-09,Expense,Entertainment,Movies,1415.48,630.0,UPI,UPI Wallet,Want,Netflix,Entertainment - Movies
+TXN01329,2025-09-04,2025-09,Expense,Travel,Tickets,429.85,936.0,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN01295,2025-09-05,2025-09,Expense,Food,Dining Out,3057.21,2646.0,Credit Card,Credit Card,Need,Local Cafe,Food - Dining Out
+TXN01297,2025-09-05,2025-09,Expense,Food,Groceries,2872.94,2646.0,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN01321,2025-09-05,2025-09,Expense,Shopping,Clothing,647.58,1555.2,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN01303,2025-09-06,2025-09,Expense,Transport,Metro,120.0,936.0,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN01304,2025-09-06,2025-09,Expense,Healthcare,Insurance,914.88,777.6,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01305,2025-09-06,2025-09,Expense,Healthcare,Medicines,774.22,777.6,Debit Card,UPI Wallet,Need,Health Clinic,Healthcare - Medicines
+TXN01324,2025-09-07,2025-09,Expense,Travel,Tickets,342.09,936.0,Bank Transfer,Savings Account,Want,IRCTC,Travel - Tickets
+TXN01331,2025-09-09,2025-09,Savings,Investments,Mutual Fund SIP,5922.41,4860.0,UPI,UPI Wallet,Saving,Zerodha,Investments - Mutual Fund SIP
+TXN01294,2025-09-10,2025-09,Expense,Food,Groceries,1360.42,2646.0,UPI,UPI Wallet,Need,FreshMart,Food - Groceries
+TXN01314,2025-09-10,2025-09,Expense,Entertainment,Events,449.75,630.0,Credit Card,Credit Card,Want,PVR,Entertainment - Events
+TXN01326,2025-09-10,2025-09,Expense,Travel,Hotel,612.64,936.0,Bank Transfer,Savings Account,Want,Airline,Travel - Hotel
+TXN01300,2025-09-11,2025-09,Expense,Transport,Metro,1193.05,936.0,Credit Card,Credit Card,Need,Metro Rail,Transport - Metro
+TXN01309,2025-09-11,2025-09,Expense,Education,Books,1550.97,1134.0,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN01310,2025-09-13,2025-09,Expense,Education,Books,1482.96,1134.0,Credit Card,Credit Card,Need,Book Store,Education - Books
+TXN01307,2025-09-14,2025-09,Expense,Healthcare,Insurance,562.92,777.6,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01299,2025-09-16,2025-09,Expense,Transport,Metro,1670.58,936.0,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01325,2025-09-16,2025-09,Expense,Travel,Tickets,1136.12,936.0,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN01313,2025-09-17,2025-09,Expense,Entertainment,Events,1393.04,630.0,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN01322,2025-09-18,2025-09,Expense,Shopping,Electronics,1545.77,1555.2,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN01315,2025-09-19,2025-09,Expense,Entertainment,Events,146.42,630.0,UPI,UPI Wallet,Want,PVR,Entertainment - Events
+TXN01327,2025-09-20,2025-09,Expense,Travel,Hotel,2314.45,936.0,UPI,UPI Wallet,Want,Hotel Partner,Travel - Hotel
+TXN01296,2025-09-21,2025-09,Expense,Food,Dining Out,255.65,2646.0,UPI,UPI Wallet,Need,Zomato,Food - Dining Out
+TXN01301,2025-09-21,2025-09,Expense,Transport,Fuel,120.0,936.0,UPI,UPI Wallet,Need,HP Fuel,Transport - Fuel
+TXN01320,2025-09-21,2025-09,Expense,Shopping,Personal Care,560.45,1555.2,Credit Card,Credit Card,Want,Myntra,Shopping - Personal Care
+TXN01292,2025-09-22,2025-09,Expense,Housing,Rent,6954.7,9990.0,UPI,UPI Wallet,Need,Electricity Board,Housing - Rent
+TXN01302,2025-09-22,2025-09,Expense,Transport,Metro,134.0,936.0,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01318,2025-09-22,2025-09,Expense,Entertainment,Streaming,120.0,630.0,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN01319,2025-09-25,2025-09,Expense,Shopping,Personal Care,2698.65,1555.2,Credit Card,Credit Card,Want,Myntra,Shopping - Personal Care
+TXN01308,2025-09-26,2025-09,Expense,Healthcare,Medicines,763.48,777.6,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Medicines
+TXN01306,2025-09-27,2025-09,Expense,Healthcare,Insurance,714.79,777.6,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01293,2025-09-28,2025-09,Expense,Housing,Rent,9046.5,9990.0,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN01312,2025-09-28,2025-09,Expense,Education,Courses,1126.53,1134.0,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN01323,2025-09-28,2025-09,Expense,Shopping,Personal Care,1409.64,1555.2,UPI,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01328,2025-09-28,2025-09,Expense,Travel,Local Travel,1174.63,936.0,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN01333,2025-10-01,2025-10,Income,Freelance,Consulting,4023.89,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Oct 2025
+TXN01349,2025-10-02,2025-10,Expense,Healthcare,Doctor Visit,949.94,779.4,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01354,2025-10-02,2025-10,Expense,Education,Books,535.58,909.3,Debit Card,UPI Wallet,Need,Udemy,Education - Books
+TXN01364,2025-10-03,2025-10,Expense,Shopping,Personal Care,289.21,1532.82,Credit Card,Credit Card,Want,Nykaa,Shopping - Personal Care
+TXN01332,2025-10-05,2025-10,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Oct 2025
+TXN01334,2025-10-05,2025-10,Income,Interest,Savings Interest,892.29,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Oct 2025
+TXN01356,2025-10-05,2025-10,Expense,Entertainment,Movies,1427.62,1117.68,UPI,UPI Wallet,Want,PVR,Entertainment - Movies
+TXN01352,2025-10-07,2025-10,Expense,Education,Courses,1070.86,909.3,Credit Card,Credit Card,Need,Book Store,Education - Courses
+TXN01353,2025-10-07,2025-10,Expense,Education,Courses,261.9,909.3,Debit Card,UPI Wallet,Need,Coursera,Education - Courses
+TXN01339,2025-10-08,2025-10,Expense,Food,Groceries,3784.26,2652.12,UPI,UPI Wallet,Need,Zomato,Food - Groceries
+TXN01351,2025-10-09,2025-10,Expense,Education,Certifications,2733.46,909.3,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN01348,2025-10-10,2025-10,Expense,Healthcare,Medicines,515.68,779.4,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN01338,2025-10-11,2025-10,Expense,Food,Snacks,4882.84,2652.12,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN01357,2025-10-11,2025-10,Expense,Entertainment,Movies,1721.13,1117.68,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN01365,2025-10-11,2025-10,Expense,Travel,Tickets,2581.42,2214.07,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN01347,2025-10-13,2025-10,Expense,Healthcare,Doctor Visit,1461.91,779.4,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01363,2025-10-15,2025-10,Expense,Shopping,Electronics,1278.27,1532.82,Credit Card,Credit Card,Want,Myntra,Shopping - Electronics
+TXN01335,2025-10-16,2025-10,Expense,Housing,Rent,1691.07,10013.12,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN01344,2025-10-16,2025-10,Expense,Transport,Fuel,1687.5,1407.25,Credit Card,Credit Card,Need,HP Fuel,Transport - Fuel
+TXN01367,2025-10-16,2025-10,Expense,Travel,Local Travel,4047.56,2214.07,UPI,UPI Wallet,Want,Hotel Partner,Travel - Local Travel
+TXN01366,2025-10-17,2025-10,Expense,Travel,Tickets,599.12,2214.07,Credit Card,Credit Card,Want,MakeMyTrip,Travel - Tickets
+TXN01337,2025-10-18,2025-10,Expense,Food,Dining Out,795.1,2652.12,Debit Card,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN01345,2025-10-19,2025-10,Expense,Healthcare,Medicines,491.84,779.4,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN01361,2025-10-19,2025-10,Expense,Shopping,Personal Care,1662.34,1532.82,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01342,2025-10-20,2025-10,Expense,Transport,Metro,2353.19,1407.25,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01355,2025-10-20,2025-10,Expense,Entertainment,Streaming,283.18,1117.68,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN01368,2025-10-20,2025-10,Savings,Investments,Mutual Fund SIP,6039.37,4871.25,UPI,UPI Wallet,Saving,Groww,Investments - Mutual Fund SIP
+TXN01341,2025-10-21,2025-10,Expense,Transport,Ride Share,1055.68,1407.25,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN01369,2025-10-21,2025-10,Savings,Investments,Mutual Fund SIP,3307.41,4871.25,UPI,UPI Wallet,Saving,Groww,Investments - Mutual Fund SIP
+TXN01336,2025-10-22,2025-10,Expense,Housing,Rent,18939.0,10013.12,Bank Transfer,Savings Account,Need,City Homes,Housing - Rent
+TXN01340,2025-10-22,2025-10,Expense,Food,Dining Out,120.0,2652.12,UPI,UPI Wallet,Need,FreshMart,Food - Dining Out
+TXN01343,2025-10-22,2025-10,Expense,Transport,Ride Share,835.25,1407.25,Debit Card,UPI Wallet,Need,Metro Rail,Transport - Ride Share
+TXN01350,2025-10-23,2025-10,Expense,Education,Books,237.38,909.3,Credit Card,Credit Card,Need,Coursera,Education - Books
+TXN01362,2025-10-23,2025-10,Expense,Shopping,Personal Care,1075.71,1532.82,UPI,UPI Wallet,Want,Amazon,Shopping - Personal Care
+TXN01358,2025-10-24,2025-10,Expense,Entertainment,Events,296.02,1117.68,UPI,UPI Wallet,Want,Netflix,Entertainment - Events
+TXN01346,2025-10-26,2025-10,Expense,Healthcare,Insurance,543.44,779.4,Bank Transfer,Savings Account,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01360,2025-10-26,2025-10,Expense,Shopping,Electronics,3232.91,1532.82,Credit Card,Credit Card,Want,Amazon,Shopping - Electronics
+TXN01359,2025-10-28,2025-10,Expense,Shopping,Clothing,3643.84,1532.82,UPI,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN01371,2025-11-01,2025-11,Income,Freelance,Consulting,10756.75,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Nov 2025
+TXN01370,2025-11-02,2025-11,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Nov 2025
+TXN01372,2025-11-03,2025-11,Income,Interest,Savings Interest,1042.44,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Nov 2025
+TXN01374,2025-11-03,2025-11,Expense,Housing,Utilities,13544.26,10036.25,UPI,UPI Wallet,Need,Water Utility,Housing - Utilities
+TXN01389,2025-11-03,2025-11,Expense,Education,Books,905.6,1139.25,UPI,UPI Wallet,Need,Book Store,Education - Books
+TXN01401,2025-11-03,2025-11,Expense,Travel,Local Travel,533.12,2219.19,UPI,UPI Wallet,Want,Airline,Travel - Local Travel
+TXN01376,2025-11-05,2025-11,Expense,Food,Snacks,7254.37,3544.33,Debit Card,UPI Wallet,Need,Local Cafe,Food - Snacks
+TXN01395,2025-11-06,2025-11,Expense,Entertainment,Movies,832.04,896.21,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Movies
+TXN01385,2025-11-07,2025-11,Expense,Healthcare,Insurance,1554.45,1302.0,UPI,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01384,2025-11-09,2025-11,Expense,Healthcare,Doctor Visit,165.56,1302.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Doctor Visit
+TXN01377,2025-11-10,2025-11,Expense,Food,Dining Out,120.0,3544.33,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN01382,2025-11-11,2025-11,Expense,Transport,Metro,1089.36,940.33,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN01386,2025-11-11,2025-11,Expense,Healthcare,Insurance,2480.86,1302.0,Bank Transfer,Savings Account,Need,Insurance Co,Healthcare - Insurance
+TXN01393,2025-11-11,2025-11,Expense,Entertainment,Streaming,727.35,896.21,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN01379,2025-11-14,2025-11,Expense,Transport,Fuel,1065.73,940.33,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01387,2025-11-14,2025-11,Expense,Education,Certifications,1114.08,1139.25,UPI,UPI Wallet,Need,Coursera,Education - Certifications
+TXN01398,2025-11-14,2025-11,Expense,Shopping,Electronics,120.0,1843.63,Debit Card,UPI Wallet,Want,Reliance Digital,Shopping - Electronics
+TXN01383,2025-11-15,2025-11,Expense,Transport,Fuel,397.55,940.33,UPI,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01397,2025-11-16,2025-11,Expense,Shopping,Personal Care,555.68,1843.63,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01400,2025-11-17,2025-11,Expense,Shopping,Electronics,2221.3,1843.63,UPI,UPI Wallet,Want,Myntra,Shopping - Electronics
+TXN01402,2025-11-17,2025-11,Expense,Travel,Hotel,569.03,2219.19,UPI,UPI Wallet,Want,Airline,Travel - Hotel
+TXN01373,2025-11-18,2025-11,Expense,Housing,Rent,8939.42,10036.25,Bank Transfer,Savings Account,Need,Electricity Board,Housing - Rent
+TXN01396,2025-11-18,2025-11,Expense,Shopping,Clothing,7571.62,1843.63,Debit Card,UPI Wallet,Want,Amazon,Shopping - Clothing
+TXN01404,2025-11-18,2025-11,Savings,Investments,Fixed Deposit,1458.8,4882.5,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Fixed Deposit
+TXN01381,2025-11-19,2025-11,Expense,Transport,Ride Share,462.08,940.33,UPI,UPI Wallet,Need,HP Fuel,Transport - Ride Share
+TXN01388,2025-11-19,2025-11,Expense,Education,Books,135.9,1139.25,Debit Card,UPI Wallet,Need,Coursera,Education - Books
+TXN01392,2025-11-20,2025-11,Expense,Entertainment,Movies,643.79,896.21,Credit Card,Credit Card,Want,PVR,Entertainment - Movies
+TXN01390,2025-11-21,2025-11,Expense,Education,Books,2920.06,1139.25,Debit Card,UPI Wallet,Need,Coursera,Education - Books
+TXN01403,2025-11-21,2025-11,Expense,Travel,Hotel,7450.46,2219.19,Credit Card,Credit Card,Want,IRCTC,Travel - Hotel
+TXN01378,2025-11-24,2025-11,Expense,Transport,Metro,260.33,940.33,UPI,UPI Wallet,Need,Uber,Transport - Metro
+TXN01405,2025-11-24,2025-11,Savings,Investments,Mutual Fund SIP,10362.71,4882.5,Bank Transfer,Savings Account,Saving,Bank RD,Investments - Mutual Fund SIP
+TXN01375,2025-11-25,2025-11,Expense,Food,Snacks,3235.36,3544.33,UPI,UPI Wallet,Need,FreshMart,Food - Snacks
+TXN01380,2025-11-25,2025-11,Expense,Transport,Metro,2307.3,940.33,Debit Card,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01391,2025-11-25,2025-11,Expense,Entertainment,Streaming,1944.22,896.21,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Streaming
+TXN01394,2025-11-27,2025-11,Expense,Entertainment,Streaming,120.0,896.21,UPI,UPI Wallet,Want,Netflix,Entertainment - Streaming
+TXN01399,2025-11-27,2025-11,Expense,Shopping,Personal Care,824.22,1843.63,UPI,UPI Wallet,Want,Reliance Digital,Shopping - Personal Care
+TXN01408,2025-12-02,2025-12,Income,Interest,Savings Interest,899.38,0.0,Bank Transfer,Savings Account,Income,Bank Interest,Interest received for Dec 2025
+TXN01418,2025-12-03,2025-12,Expense,Transport,Fuel,1636.46,942.5,UPI,UPI Wallet,Need,Metro Rail,Transport - Fuel
+TXN01432,2025-12-03,2025-12,Expense,Entertainment,Events,922.46,748.56,Credit Card,Credit Card,Want,Spotify,Entertainment - Events
+TXN01407,2025-12-04,2025-12,Income,Freelance,Consulting,3193.08,0.0,Bank Transfer,Savings Account,Income,Client Payment,Freelance received for Dec 2025
+TXN01431,2025-12-04,2025-12,Expense,Entertainment,Streaming,1016.64,748.56,Credit Card,Credit Card,Want,Spotify,Entertainment - Streaming
+TXN01406,2025-12-05,2025-12,Income,Salary,Primary Salary,83790.0,0.0,Bank Transfer,Savings Account,Income,Employer Payroll,Salary received for Dec 2025
+TXN01416,2025-12-06,2025-12,Expense,Transport,Fuel,451.45,942.5,Credit Card,Credit Card,Need,Ola,Transport - Fuel
+TXN01424,2025-12-07,2025-12,Expense,Healthcare,Insurance,328.68,783.0,Debit Card,UPI Wallet,Need,Apollo Pharmacy,Healthcare - Insurance
+TXN01430,2025-12-07,2025-12,Expense,Entertainment,Movies,621.36,748.56,Credit Card,Credit Card,Want,Netflix,Entertainment - Movies
+TXN01414,2025-12-08,2025-12,Expense,Food,Groceries,906.04,2664.38,Debit Card,UPI Wallet,Need,Zomato,Food - Groceries
+TXN01436,2025-12-08,2025-12,Expense,Shopping,Electronics,2380.81,2309.85,UPI,UPI Wallet,Want,Amazon,Shopping - Electronics
+TXN01439,2025-12-08,2025-12,Expense,Travel,Local Travel,2505.36,1112.15,UPI,UPI Wallet,Want,IRCTC,Travel - Local Travel
+TXN01443,2025-12-08,2025-12,Expense,Travel,Local Travel,1476.55,1112.15,Credit Card,Credit Card,Want,Airline,Travel - Local Travel
+TXN01411,2025-12-09,2025-12,Expense,Food,Dining Out,2505.39,2664.38,Credit Card,Credit Card,Need,Zomato,Food - Dining Out
+TXN01434,2025-12-10,2025-12,Expense,Entertainment,Events,1524.53,748.56,UPI,UPI Wallet,Want,BookMyShow,Entertainment - Events
+TXN01409,2025-12-11,2025-12,Expense,Housing,Rent,4881.17,10059.38,UPI,UPI Wallet,Need,Water Utility,Housing - Rent
+TXN01427,2025-12-11,2025-12,Expense,Education,Certifications,947.89,1522.5,Credit Card,Credit Card,Need,Book Store,Education - Certifications
+TXN01437,2025-12-11,2025-12,Expense,Shopping,Personal Care,1830.95,2309.85,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01441,2025-12-11,2025-12,Expense,Travel,Local Travel,2438.25,1112.15,Bank Transfer,Savings Account,Want,IRCTC,Travel - Local Travel
+TXN01422,2025-12-12,2025-12,Expense,Healthcare,Insurance,165.37,783.0,Debit Card,UPI Wallet,Need,Insurance Co,Healthcare - Insurance
+TXN01423,2025-12-13,2025-12,Expense,Healthcare,Insurance,1654.92,783.0,Bank Transfer,Savings Account,Need,Health Clinic,Healthcare - Insurance
+TXN01438,2025-12-13,2025-12,Expense,Shopping,Personal Care,7576.16,2309.85,Debit Card,UPI Wallet,Want,Nykaa,Shopping - Personal Care
+TXN01417,2025-12-16,2025-12,Expense,Transport,Fuel,352.13,942.5,Debit Card,UPI Wallet,Need,Uber,Transport - Fuel
+TXN01425,2025-12-16,2025-12,Expense,Healthcare,Medicines,1014.06,783.0,UPI,UPI Wallet,Need,Insurance Co,Healthcare - Medicines
+TXN01412,2025-12-17,2025-12,Expense,Food,Dining Out,743.94,2664.38,UPI,UPI Wallet,Need,Big Bazaar,Food - Dining Out
+TXN01426,2025-12-17,2025-12,Expense,Education,Courses,888.83,1522.5,Credit Card,Credit Card,Need,Coursera,Education - Courses
+TXN01419,2025-12-18,2025-12,Expense,Transport,Fuel,506.97,942.5,UPI,UPI Wallet,Need,Ola,Transport - Fuel
+TXN01410,2025-12-19,2025-12,Expense,Housing,Utilities,15919.77,10059.38,Bank Transfer,Savings Account,Need,City Homes,Housing - Utilities
+TXN01444,2025-12-21,2025-12,Expense,Travel,Local Travel,300.46,1112.15,UPI,UPI Wallet,Want,Airline,Travel - Local Travel
+TXN01445,2025-12-21,2025-12,Savings,Investments,Emergency Fund,1940.57,4893.75,Bank Transfer,Savings Account,Saving,Groww,Investments - Emergency Fund
+TXN01421,2025-12-22,2025-12,Expense,Healthcare,Insurance,914.64,783.0,UPI,UPI Wallet,Need,Health Clinic,Healthcare - Insurance
+TXN01440,2025-12-22,2025-12,Expense,Travel,Tickets,120.0,1112.15,UPI,UPI Wallet,Want,Hotel Partner,Travel - Tickets
+TXN01413,2025-12-23,2025-12,Expense,Food,Groceries,6001.64,2664.38,Credit Card,Credit Card,Need,Local Cafe,Food - Groceries
+TXN01433,2025-12-23,2025-12,Expense,Entertainment,Events,262.27,748.56,UPI,UPI Wallet,Want,Spotify,Entertainment - Events
+TXN01442,2025-12-23,2025-12,Expense,Travel,Local Travel,1320.32,1112.15,Bank Transfer,Savings Account,Want,Airline,Travel - Local Travel
+TXN01446,2025-12-23,2025-12,Savings,Investments,Fixed Deposit,7277.18,4893.75,UPI,UPI Wallet,Saving,Zerodha,Investments - Fixed Deposit
+TXN01435,2025-12-26,2025-12,Expense,Shopping,Personal Care,179.81,2309.85,Debit Card,UPI Wallet,Want,Myntra,Shopping - Personal Care
+TXN01415,2025-12-27,2025-12,Expense,Transport,Metro,486.05,942.5,UPI,UPI Wallet,Need,HP Fuel,Transport - Metro
+TXN01428,2025-12-27,2025-12,Expense,Education,Certifications,3074.06,1522.5,Credit Card,Credit Card,Need,Udemy,Education - Certifications
+TXN01420,2025-12-28,2025-12,Expense,Transport,Ride Share,2055.65,942.5,Credit Card,Credit Card,Need,Uber,Transport - Ride Share
+TXN01429,2025-12-28,2025-12,Expense,Entertainment,Events,120.0,748.56,Credit Card,Credit Card,Want,BookMyShow,Entertainment - Events
